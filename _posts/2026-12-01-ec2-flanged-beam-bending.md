@@ -214,7 +214,7 @@ The minimum is max(1.0 × 25, 20 + 5, 20) = **25 mm** with 20 mm aggregate, so 3
 
 ### Step 10: The Support Section
 
-The flange is in tension at the support. The compression block for the support moment sits in the 300 mm web, but the tension zone includes the flange: the §9.2.1.1(1) minimum is checked on b_t = b_eff = 2,340 mm, not on the web alone (the web-only reduction applies only when the flange is in compression). EC2 §9.2.1.2(1) does not let a simply supported beam pretend to be pinned: in monolithic construction the support section is designed for partial fixity of at least β₁ of the maximum span moment. β₁ is a National Annex parameter; we adopt 0.15 as the design assumption.
+The flange is in tension at the support. The compression block for the support moment sits in the 300 mm web, but the tension zone includes the flange: the §9.2.1.1(1) minimum is checked on b_t = b_eff = 2,340 mm, not on the web alone: Note 2 to §9.2.1.1(1) applies the web-only reduction only when the flange is in compression, and in hogging the flange is in tension, so b_t is the mean tension-zone width, taken as the §5.3.2.1 effective flange width. EC2 §9.2.1.2(1) does not let a simply supported beam pretend to be pinned: in monolithic construction the support section is designed for partial fixity of at least β₁ of the maximum span moment. β₁ is a National Annex parameter; we adopt 0.15 as the design assumption.
 
 M_fix = 0.15 × 347.6 = **52.1 kNm**
 
