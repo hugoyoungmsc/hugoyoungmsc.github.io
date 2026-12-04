@@ -60,7 +60,7 @@ Strain limits from Table 3.1 and §6.1(3)P:
 
 `ε_cu3 = 3.5 ‰` (compression) and `ε_c3 = 1.75 ‰`
 
-Steel modulus `E_s = 200,000 MPa` (§3.2.7(4)). The steel yields at `ε_yd = f_yd/E_s = 2.174 ‰`.
+Steel modulus `E_s = 200,000 MPa` (§3.2.7(2), Fig 3.8). The steel yields at `ε_yd = f_yd/E_s = 2.174 ‰`.
 
 ### Step 2: Section and Bar Layout
 
@@ -101,7 +101,7 @@ where `d_s,t`, `d_s,c` and `d_c` are the distances of the tensile steel, compres
 
 ### Step 4: One Complete Point — x = 132.40 mm
 
-The design axial force is 800 kN. Because N increases monotonically with x, a bisection finds the depth that gives that N:
+The design axial force is 800 kN. N increases with x within each bar interval (there are small steps where a bar enters the block); a bisection bracketed between the bar depths finds the depth that gives that N:
 
 | x (mm) | N (kN) | M (kNm) |
 |--------|--------|---------|
@@ -159,13 +159,13 @@ Repeat the calculation for x from near zero to a depth beyond the section. The k
 | Pure bending | 59.49 | 0 | 135.4 | No axial force |
 | Balanced | 212.51 | 1,340.4 | 276.9 | Bottom steel reaches ε_yd as concrete reaches ε_cu3 |
 | Design point | 132.40 | 800.0 | 241.1 | M_Rd at N_Ed |
-| Squash load (upper bound) | → ∞ | 4,014.4 | 0 | All steel at f_yd; see note below |
+| Squash load (independent upper bound) | — | 4,014.4 | 0 | All steel at f_yd; see note below |
 
 The curve rises from pure tension, passes through pure bending at 135.4 kNm, peaks at the balanced point (276.9 kNm at 1,340.4 kN), then falls as the axial force increases. Below the balanced point the section is **tension-controlled** — the bottom steel yields before the concrete crushes. Above it, the section is **compression-controlled** — the concrete crushes while the bottom steel is still elastic.
 
 ![P-M interaction diagram — 400 × 400 mm column with 4H25 under axial force and uniaxial bending](/assets/ec2-column-pm-interaction.svg)
 
-One note on the top of the curve: the squash load of 4,014.4 kN assumes every bar has reached `f_yd` in compression. The strain-compatibility curve uses the actual steel strains, which are limited by ε_c3 in the fully compressed state; its x → ∞ limit is ≈3,848 kN, so it approaches — but does not reach — the 4,014 kN upper bound. The design point at 800 kN is far below this region.
+One note on the top of the curve: the squash load of 4,014.4 kN assumes every bar has reached `f_yd` in compression. The strain-compatibility curve uses the actual steel strains; the concrete strain at the far face tends to ε_c3 as x → ∞ and the steel stresses are capped at f_yd. Its x → ∞ limit is ≈3,848 kN, so it approaches — but does not reach — the 4,014 kN upper bound. The design point at 800 kN is far below this region.
 
 ### Step 6: Check the Design Point
 

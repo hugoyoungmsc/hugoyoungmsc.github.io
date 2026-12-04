@@ -52,6 +52,8 @@ Because the beam carries a predominantly uniformly distributed load, §6.2.1(8) 
 
 V_Ed = 231.8 − 77.25 × (0.150 + 0.5445) = **178.1 kN**
 
+Links must continue to the support (§6.2.1(8)); the shear check is taken at d from the face, but the links are detailed over the full shear zone.
+
 If we skipped this rule and checked at the face (220 kN), we would be over-designing the links by about 25%. The reduction is a real clause, not a convenience.
 
 ### Step 2: Material Properties
@@ -96,7 +98,7 @@ For completeness, the absolute cap on V_Ed from §6.2.2(6): 0.5 × b_w × d × �
 
 ![EC2 truss model — concrete struts at θ = 21.8° fanning from the supports, vertical links, compression chord on top, tension chord at the bottom](/assets/ec2-shear-truss-model.svg)
 
-*The truss model we are working with. Note the struts: cot θ = 2.5 means each one runs 2.5 times further horizontally than the lever arm z — genuinely flat, which is why the links do most of the work.*
+*The truss model we are working with. Note the struts: cot θ = 2.5 means each one runs 2.5 times further horizontally than the lever arm z — genuinely flat: the strut carries a larger force and fewer links are needed.*
 
 Strength reduction factor (Eq 6.6N): ν = 0.6 × (1 − 30/250) = **0.528**
 
@@ -122,9 +124,9 @@ A_sw/s = V_Ed / (z × f_ywd × cot θ) (Eq 6.8, rearranged)
 
 = 178.1×10³ / (490 × 435 × 2.5) = 0.334 mm²/mm = **334 mm²/m**
 
-H8 two-leg links: A_sw = 2 × 50.3 = 100.5 mm² → s = 100.5 / 0.334 = 301 mm.
+H8 two-leg links: A_sw = 2 × 50.265 = 100.53 mm² → s = 100.53 / 0.334 = 301 mm.
 
-Try H8@300: V_Rd,s = 100.5/300 × 490 × 435 × 2.5 = **178.5 kN** (Eq 6.8) — passes at a ratio of 0.998.
+Try H8@300: V_Rd,s = 100.53/300 × 490 × 435 × 2.5 = **178.5 kN** (Eq 6.8) — passes at a ratio of 0.998.
 
 Technically that works. I would never detail it that tight. Rounding to **H8@250** gives V_Rd,s = 214.2 kN (ratio 0.83) for about 0.5 kg of extra steel per metre of beam. When the ratio on a hand calc is 0.998, the field tolerance of your bar bending has already eaten your margin.
 
@@ -161,7 +163,7 @@ If you spot a mistake or want a variation of this example, write to me at hugo@c
 
 ## What I'm Building
 
-I'm building a tool that runs this exact sequence — section in, it checks V_Rd,c, V_Rd,max, sizes the links, and flags the traps before you hit them: the ν₁ shortcut, the NA differences, the 0.998 near-miss. Twenty minutes of arithmetic becomes twenty seconds. If that sounds useful, write to me at hugo@civion.cloud and I'll tell you when it's ready.
+I'm building a tool that runs this exact sequence — section in, it checks V_Rd,c, V_Rd,max, sizes the links, and shows the traps before you hit them: the ν₁ shortcut, the CEN/French-NA differences, the 0.998 near-miss. Twenty minutes of arithmetic becomes twenty seconds. If that sounds useful, write to me at hugo@civion.cloud and I'll tell you when it's ready.
 
 ---
 

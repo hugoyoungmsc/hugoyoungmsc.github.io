@@ -59,7 +59,7 @@ Compare this with the ultimate moment, 347.6 kNm. The service moment is 53% of i
 
 d = h − c_nom − φ_link − φ/2 = 600 − 35 − 8 − 12.5 = **544.5 mm**
 
-The same value used in the shear post. The 55.5 mm from the tension face to the bar centre is the d′ that will reappear in the section analysis.
+The same value used in the shear post. The 55.5 mm is the distance from the tension face to the bar centre; because the section is symmetric it is also the compression-face d′ used in the section analysis.
 
 ### Step 3: Cracked Section — Neutral Axis and Steel Stress
 
@@ -77,9 +77,9 @@ b x²/2 = α_e A_s (d − x)
 
 150 x² = 6.06 × 1963.5 × (544.5 − x) = 11 900 (544.5 − x)
 
-150 x² + 11 900 x − 6 479 800 = 0
+150 x² + 11 900 x − 6 479 550 = 0
 
-x = [−11 900 + √(11 900² + 4 × 150 × 6 479 800)]/(2 × 150) = **171.9 mm**
+x = [−11 900 + √(11 900² + 4 × 150 × 6 479 550)]/(2 × 150) = **171.9 mm**
 
 The cracked second moment of area:
 
@@ -129,7 +129,7 @@ The lower bound:
 
 0.6 σ_s/E_s = 0.6 × 192.9/200 000 = 0.579 × 10⁻³
 
-The Eq (7.9) value governs. In most beams the floor does not control; it exists for cases where the reinforcement is lightly stressed and tension stiffening would otherwise give a very small strain.
+The Eq (7.9) value governs. In most beams the floor does not control; it exists for cases where the reinforcement is lightly stressed and tension stiffening would otherwise give a very small strain. Creep is not included in α_e (the long-term effect is carried by k_t = 0.4); shrinkage-induced cracking is not included — this is the load-induced crack width.
 
 ### Step 6: Maximum Crack Spacing — Eq (7.11)
 
@@ -156,9 +156,9 @@ Against the 0.4 mm limit, the ratio is 0.476 — the section passes with margin.
 
 ### Step 8: Two Cross-Checks
 
-**Table 7.2N.** At σ_s = 192.9 MPa and w_k = 0.4 mm, the table gives a maximum bar diameter between 40 mm (at 160 MPa) and 32 mm (at 200 MPa), interpolating to about **33.4 mm**. The provided 25 mm bars pass.
+**Table 7.2N.** At σ_s = 192.9 MPa and w_k = 0.4 mm, the table gives a maximum bar diameter between 40 mm (at 160 MPa) and 32 mm (at 200 MPa), interpolating to about **33.4 mm**. The table assumes c = 25 mm; §7.3.3(2) Eq (7.6N) adjusts φ* for the actual cover and f_ct,eff — here the adjusted value is 34.6 mm, still above the provided 25 mm. The bars pass.
 
-**Eq (7.14), for reference.** The upper bound 1.3(h − x) = 1.3 × 428.1 = **556.5 mm** would give w_k = 0.449 mm — a fail against the 0.4 mm limit (ratio 1.12). Under the CEN text Eq (7.14) is an upper bound for situations where bonded reinforcement spacing exceeds 5(c + φ/2) or there is no bonded reinforcement in the tension zone; neither applies here. Some National Annexes take a different view and apply Eq (7.14) whenever it exceeds Eq (7.11) — the French NA is one. Civion computes the CEN route by default and evaluates the NF NA alternative alongside it, so the report shows both. If your NA is one of them, this beam fails at 0.449 mm and needs either more bars or a smaller diameter.
+**Eq (7.14), for reference.** The upper bound 1.3(h − x) = 1.3 × 428.1 = **556.5 mm** would give w_k = 0.449 mm — a fail against the 0.4 mm limit (ratio 1.12). Under the CEN text Eq (7.14) is an upper bound for situations where bonded reinforcement spacing exceeds 5(c + φ/2) or there is no bonded reinforcement in the tension zone; neither applies here. Some National Annexes take a different view and apply Eq (7.14) whenever it exceeds Eq (7.11) — the French NA is one. Civion computes the CEN route by default and evaluates the NF NA alternative alongside it, so the report shows both. If your NA is one of them, this beam fails at 0.449 mm and needs more bars: a smaller diameter alone does not help once Eq (7.14) governs (4H20 gives 0.743 mm; 7H20 gives 0.394 mm but cannot fit in one layer). (The French NA Table 7.1NF note (2) exempts X0/XC1 from the w_max calculation absent specific project requirements; the CEN 0.4 mm limit is used here.)
 
 ## Result Summary
 
