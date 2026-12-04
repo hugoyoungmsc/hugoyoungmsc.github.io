@@ -15,18 +15,18 @@ The same 6 m office beam as the shear and bending posts is not a rectangle: it c
 - §5.3.2.1(2)–(3), Eqs (5.7), (5.7a), (5.7b), Figures 5.2 and 5.3: effective flange width at all limit states; b_eff,i = 0.2·b_i + 0.1·l_0 ≤ 0.2·l_0 and ≤ b_i, with l_0 the distance between points of zero moment
 - §5.3.2.1(4): for structural analysis, a constant flange width may be assumed over the whole span, taken at the span section
 - §5.3.2.1(1)P: the effective width depends on the transverse reinforcement — an assumed condition, not a free gift
-- §6.1(2): plane sections remain plane; tensile strength of the concrete is ignored; concrete stresses from §3.1.7 and steel stresses from §3.2
+- §6.1(2)P: plane sections remain plane; tensile strength of the concrete is ignored; concrete stresses from §3.1.7 and steel stresses from §3.2
 - §3.1.6(1)P, Eq (3.15): f_cd = α_cc · f_ck / γ_C — α_cc = 1.0 is the recommended value (check your National Annex)
-- §3.1.7(3), Eqs (3.19) and (3.20): rectangular stress block, λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa
+- §3.1.7(3), Eqs (3.19) and (3.21): rectangular stress block, λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa
 - §3.2.7(2) and (4): f_yd = f_yk / γ_S, E_s = 200 GPa
-- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis — δ ≥ k₁ + k₂·x_u/d; at δ = 1 this gives x_u/d ≤ 0.45 for C50/60
+- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis — δ ≥ k₁ + k₂·x_u/d; at δ = 1 this gives x_u/d ≤ 0.448 for C50/60. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members; this simply supported beam uses the δ = 1 value as a conservative screen.
 - §9.2.1.1(1), Eq (9.1N): minimum steel, with b_t the mean width of the tension zone — for a T-beam with the flange in compression, only the web width counts
 - §9.2.1.1(3): maximum steel, A_s,max = 0.04·A_c (recommended)
 - §9.2.1.2(1), Notes 1 and 2: even on simple supports, the support section is designed for partial fixity of at least β₁ = 0.15 of the span moment, and the §9.2.1.1(1) minimum still applies
 - §8.2(2): minimum clear spacing between bars
 - EN 1990 Eq (6.10): persistent design situation, γ_G = 1.35, γ_Q = 1.5
 
-All values below are the EN 1992-1-1 recommended (CEN) values. Check your National Annex before relying on any of them. The method is cross-checked against the Designer's Guide to EN 1992-1-1 and EN 1992-1-2 (§5.2.3 for flanged sections, Chapter 3 for effective width); the two independent routes agree number for number.
+All values below are the EN 1992-1-1 recommended (CEN) values. Check your National Annex before relying on any of them. The method is cross-checked against the Designer's Guide to EN 1992-1-1 and EN 1992-1-2 (§5.2.3 for flanged sections, Chapter 3 for effective width); the two independent routes agree to rounding; the Guide's f_av/β constants differ slightly, as the Step 8 parenthetical notes.
 
 ## Input Data
 
@@ -111,7 +111,7 @@ The two roots are x = **17.27 mm** and x = 1,344 mm. The second is not a section
 
 Check the assumption: λx = 0.8 × 17.27 = **13.8 mm**, and h_f = 180 mm. The block sits comfortably inside the flange, so the rectangle of width b_eff is the correct model. The check is not optional: had λx exceeded h_f, the block would spill into the web and Step 8's equations would apply.
 
-The Designer's Guide states the same screen as "the neutral axis at the ultimate limit state remains within the flange" (§5.2.3) — that is x ≤ h_f, the slightly stricter test, since the block is only 0.8x deep. Both pass by a wide margin: x = 17.27 mm and λx = 13.8 mm against 180 mm. If you design from the guide's charts, Fig. 5.7 carries an x/d scale for exactly this purpose: compare x/d with h_f/d. Here x/d = 0.032 against h_f/d = 0.331 (0.413 if you use the sharper λx ≤ h_f test), so the rectangle of width b_eff is the right model.
+The Designer's Guide states the same screen as "the neutral axis at the ultimate limit state remains within the flange" (§5.2.3) — that is x ≤ h_f, the slightly stricter test, since the block is only 0.8x deep. Both pass by a wide margin: x = 17.27 mm and λx = 13.8 mm against 180 mm. If you design from the guide's charts, Fig. 5.7 carries an x/d scale for exactly this purpose: compare x/d with h_f/d. Here x/d = 0.032 against h_f/d = 0.331 (0.413 if you use the block-depth test λx ≤ h_f, which is less strict), so the rectangle of width b_eff is the right model.
 
 ### Step 5: Required Reinforcement
 
@@ -186,7 +186,7 @@ For the narrow-flange case, M_flange = 20 × 300 × 180 × 454.5 / 10⁶ = **490
 
 The guide's practical conclusion is worth quoting: "From experience, it will only very infrequently be necessary to do other than consider a flanged beam as rectangular." The Step 4 check is what tells you when that experience does not apply.
 
-Where does the section stop yielding? At the balanced point, x_bal/d = ε_cu3/(ε_cu3 + ε_yd) = 0.617, so x_bal = 335.9 mm — already in the web branch. That section would need A_s,bal = 20,599 mm² (11.4 % of the web, far above A_s,max) and would resist 3,999 kNm. The demand is 0.09 of that. This is why the post does not spend time on an "over-reinforced" warning: the flange makes it unreachable in this geometry.
+Where does the section stop yielding? At the balanced point, x_bal/d = ε_cu3/(ε_cu3 + ε_yd) = 0.617, so x_bal = 335.9 mm — already in the web branch. That section would need A_s,bal = 20,599 mm² — above the web-only A_s,max of 7,200 mm², though below the effective-overhang T maximum of 21,888 mm² — and would resist 3,999 kNm. The demand is 0.09 of that. This is why the post does not spend time on an "over-reinforced" warning: the flange makes it unreachable in this geometry.
 
 ### Step 9: Detailing
 
@@ -198,13 +198,13 @@ A_s,min = max(0.26 × f_ctm / f_yk, 0.0013) × b_t × d
 = max(0.26 × 2.9 / 500, 0.0013) × 300 × 544.5
 = max(0.001508, 0.0013) × 163,350 = **246 mm²** ✓
 
-Maximum steel, §9.2.1.1(3): on the gross T area A_c = 300 × 600 + 2 × 1,020 × 180 = 547,200 mm²,
+Maximum steel, §9.2.1.1(3): on the effective-overhang T area A_c,eff = 300 × 600 + 2 × 1,020 × 180 = 547,200 mm² (the actual gross slab width 4,500 mm would give 936,000 mm²; using the effective overhangs is conservative),
 
 A_s,max = 0.04 × 547,200 = **21,888 mm²** ✓
 
 A stricter reading applies the 4 % to the web only: 0.04 × 180,000 = 7,200 mm². Neither binds at 1,963.5 mm²; the ambiguity is recorded in the workbook.
 
-Reinforcement ratio: ρ = 1,963.5 / 547,200 = **0.36 %**.
+Reinforcement ratio: ρ = 1,963.5 / 547,200 = **0.36 %** on the effective-overhang area (0.21 % on the actual gross T).
 
 Clear spacing, §8.2(2):
 

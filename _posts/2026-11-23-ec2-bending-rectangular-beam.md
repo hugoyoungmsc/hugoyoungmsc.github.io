@@ -8,19 +8,19 @@ tags: [EC2, bending, flexure, beam, worked example]
 
 ## The Problem
 
-The same 6 m office beam as the shear worked example: 300 × 600 mm, C30/37, B500B, carrying g_k = 35 kN/m and q_k = 20 kN/m. The design moment is 347.6 kNm at midspan, and the shear post took 4H25 as the main steel from a "bending pre-step" it did not show. This post is that step. The task is to design the longitudinal steel for bending at the ultimate limit state: solve the neutral axis from the rectangular stress block, size the bars, verify the provided section against the design moment, and check whether the steel yields before the concrete crushes — every intermediate value shown. No iteration is needed: the equilibrium equation is a quadratic, and both roots should be examined.
+The same 6 m office beam as the shear worked example: 300 × 600 mm, C30/37, B500B, carrying g_k = 35 kN/m and q_k = 20 kN/m. The design moment is 347.6 kNm at midspan, and the shear post took 4H25 as the main steel from a compact bending pre-step. This post is the full step. The task is to design the longitudinal steel for bending at the ultimate limit state: solve the neutral axis from the rectangular stress block, size the bars, verify the provided section against the design moment, and check whether the steel yields before the concrete crushes — every intermediate value shown. No iteration is needed: the equilibrium equation is a quadratic, and both roots should be examined.
 
 ## The Relevant Clauses
 
 - §6.1(2): plane sections remain plane; tensile strength of the concrete is ignored; concrete stresses from §3.1.7 and steel stresses from §3.2
 - §3.1.6(1)P, Eq (3.15): f_cd = α_cc · f_ck / γ_C — α_cc = 1.0 is the recommended value (0.8–1.0; check your National Annex)
-- §3.1.7(3), Eq (3.19) and (3.20): rectangular stress block with λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa
+- §3.1.7(3), Eqs (3.19) and (3.21): rectangular stress block with λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa
 - Table 3.1: C30/37 — f_ctm = 2.9 MPa, ε_cu3 = 3.5 ‰ (bilinear diagram, Figure 3.4)
-- §3.2.7(2) and (4): f_yd = f_yk / γ_S, E_s = 200 GPa
+- §3.2.7(2), Fig 3.8: f_yd = f_yk / γ_S; E_s = 200 GPa
 - §9.2.1.1(1), Eq (9.1N) and §9.2.1.1(3): minimum and maximum longitudinal steel
 - §8.2(2): minimum clear spacing between bars
 - EN 1990 Eq (6.10): persistent design situation, γ_G = 1.35, γ_Q = 1.5
-- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis with limited redistribution — δ ≥ k₁ + k₂·x_u/d, with recommended k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2); at δ = 1 this gives x_u/d ≤ 0.45 for C50/60
+- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis with limited redistribution — δ ≥ k₁ + k₂·x_u/d, with recommended k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2); at δ = 1 this gives x_u/d ≤ 0.448 for C50/60. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members; this simply supported beam uses the δ = 1 value as a conservative screen.
 
 All values below are the EN 1992-1-1 recommended (CEN) values. Check your National Annex before relying on any of them.
 
@@ -106,9 +106,9 @@ z = 544.5 − 0.4 × 149.4 = **484.7 mm**
 
 Equilibrium of forces, C = T:
 
-C = 4,800 × 149.4 = 717,139 N = **717.1 kN**
+C = 4,800 × 149.4 = 717,120 N = **717.1 kN**
 
-A_s,req = C / f_yd = 717,139 / 434.8 = **1,649 mm²**
+A_s,req = C / f_yd = 717,120 / 434.8 = **1,649 mm²**
 
 ### Step 6: Bar Selection
 
@@ -137,11 +137,11 @@ M_Rd = T × z = 853.7 × 473.4 / 1,000 = **404.1 kNm**
 
 Utilisation: M_Ed / M_Rd = 347.6 / 404.1 = **0.86**.
 
-The steel strain at the design section, from strain compatibility (§6.1(2)):
+The steel strain at the ultimate limit state (concrete at ε_cu3), from strain compatibility (§6.1(2)):
 
-ε_s = ε_cu3 × (d − x) / x = 3.5 × (544.5 − 177.9) / 177.9 = **7.22 ‰**
+ε_s = ε_cu3 × (d − x) / x = 3.5 × (544.5 − 177.9) / 177.9 = **7.21 ‰** (hypothetical, capped at f_yd)
 
-That is more than three times ε_yd = 2.174 ‰, so the steel yields well before the concrete crushes. Good — but "the steel yields" is a conclusion, and Step 8 shows how to prove it before choosing bars rather than after.
+That is the strain at **M_Rd**, not at M_Ed; at M_Ed the section is elastic and the steel is below f_yd. At M_Rd the concrete is at ε_cu3, so the steel strain is far beyond ε_yd = 2.174 ‰. Good — but "the steel yields" is a conclusion, and Step 8 shows how to prove it before choosing bars rather than after.
 
 ### Step 8: The Balanced Section — When Does the Steel Yield?
 
@@ -151,7 +151,7 @@ x_bal / d = ε_cu3 / (ε_cu3 + ε_yd) = 3.5 / (3.5 + 2.174) = **0.617**
 
 For this section:
 
-x_bal = 0.617 × 544.5 = **335.9 mm**
+x_bal = 0.617 × 544.5 = **336.0 mm**
 
 z_bal = 544.5 − 0.4 × 335.9 = **410.1 mm**
 
@@ -165,7 +165,7 @@ The balanced point is a property of the section, not a code limit: it tells you 
 
 δ ≥ k₁ + k₂ · x_u/d
 
-with k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) at the recommended values. For no redistribution (δ = 1) and ε_cu2 = 3.5 ‰, k₂ = 1.25 and the expression gives x_u/d ≤ 0.448 — the familiar 0.45 limit is this equation evaluated at δ = 1, not a separate ductility rule. The Designer's Guide to EN 1992-1-1 (§5.2.1) reads clause 5.5 the same way and sets the singly reinforced limit from it: when the moment exceeds the limiting value for the δ used, the section needs compression reinforcement (§5.2.2, Eqs D5.7/D5.8), not more tension steel.
+with k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) at the recommended values. For no redistribution (δ = 1) and ε_cu2 = 3.5 ‰, k₂ = 1.25 and the expression gives x_u/d ≤ 0.448. This post uses that value as a conservative ductility screen; §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members, which is not the case for this simply supported beam. The Designer's Guide to EN 1992-1-1 (§5.2.1) reads clause 5.5 the same way and sets the singly reinforced limit from it: when the moment exceeds the limiting value for the δ used, the section needs compression reinforcement (§5.2.2, Eqs D5.7/D5.8), not more tension steel.
 
 For this beam, x/d = 0.327 at the provided steel, below 0.448, so a singly reinforced section is admissible and 4H25 is the whole solution. The balanced ratio of 0.617 sits well above both — that margin is what makes the yielding conclusion comfortable.
 
@@ -195,11 +195,11 @@ The minimum is max(k₁φ, d_g + 5, 20) = max(25, 25, 20) = **25 mm** with 20 mm
 | A_s required | 1,649 mm² | 1,963.5 mm² (4H25) | 0.84 | ✅ |
 | A_s,min (§9.2.1.1(1)) | 1,963.5 mm² | 246 mm² | 0.13 | ✅ |
 | A_s,max (§9.2.1.1(3)) | 1,963.5 mm² | 7,200 mm² | 0.27 | ✅ |
-| x/d provided | 0.327 | balanced 0.617 | 0.53 | ✅ |
-| ε_s at M_Ed | 7.22 ‰ | ε_yd = 2.174 ‰ | 3.3 | ✅ |
+| x/d provided | 0.327 | limit 0.448 (§5.5(4), δ = 1) | 0.73 | ✅ |
+| ε_s at M_Rd (hypothetical) | 7.21 ‰ | ε_yd = 2.174 ‰ | 3.3 | ✅ |
 | Clear bar spacing (§8.2(2)) | 38 mm | 25 mm | 0.66 | ✅ |
 
-The provided x/d in the table is 177.9 / 544.5 = 0.327; the required one is 0.274. Both sit well below the balanced ratio of 0.617, which is the point of Step 8.
+The provided x/d in the table is 177.9 / 544.5 = 0.327; the required one is 0.274. Both sit below the 0.448 ductility screen; the balanced ratio 0.617 is not the design limit, and Step 8 uses it only to show how far the section is from the balanced point.
 
 ## What This Post Does Not Cover
 
@@ -213,4 +213,4 @@ The workbook carries every value in this post — inputs, the quadratic, the bal
 
 ## What I'm Building
 
-Bending design is where most spreadsheet errors enter a project: a wrong lever arm or an unchecked second root is invisible in the output and decisive in the design. I'm building Civion's EC2 RC Column Section Designer to run this equilibrium — and the strain-compatibility check behind it — across load cases at once, with every intermediate value kept visible. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Bending design is where most spreadsheet errors enter a project: a wrong lever arm or an unchecked second root is invisible in the output and decisive in the design. I'm building Civion's EC2 Beam Designer to run this equilibrium — and the strain-compatibility check behind it — across load cases at once, with every intermediate value kept visible. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
