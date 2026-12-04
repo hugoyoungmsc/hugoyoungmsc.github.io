@@ -46,7 +46,7 @@ All values below are the EN 1992-1-1 recommended (CEN) values. Check your Nation
 | Main bars | 4H25 | — | To be confirmed in Step 6 |
 | Max aggregate d_g | 20 | mm | For the spacing check |
 
-The loads are inherited deliberately: the series works one beam, and the T-section is what that beam has always been. At 4.5 m centres they correspond to about 7.8 kN/m² permanent and 4.4 kN/m² variable — an office floor with a heavy partitions allowance, not a warehouse.
+The loads are inherited deliberately: the series works one beam, and the T-section is what that beam has always been. At 4.5 m centres they correspond to about 7.8 kN/m² permanent and 4.4 kN/m² variable — an office floor with a heavy partitions allowance, not a warehouse. The series' earlier posts used a 5.0 m tributary width; this example uses 4.5 m so the inherited line loads correspond to a plausible office floor (judgment call 1).
 
 ## Step-by-Step Calculation
 
@@ -176,7 +176,7 @@ For this section the switch happens at λx = h_f = 180 mm, i.e. x = 225 mm, and 
 
 M* = η × f_cd × b_eff × h_f × (d − h_f/2) = 20 × 2,340 × 180 × (544.5 − 90) / 10⁶ = **3,829 kNm**
 
-Eleven times the design moment. For an office beam at a normal spacing the block stays in the flange — but the equations are not decoration. A narrow-flange member with a heavy moment does reach them: at b_eff = 600 mm and M = 1,150 kNm, the same two-part block gives x = **334.3 mm** and A_s,req = **6,175 mm²** — 3.8 % of the web, a heavily congested 300 mm web. The workbook carries both branch cases so you can see where the switch sits for a given geometry.
+Eleven times the design moment. For an office beam at a normal spacing the block stays in the flange — but the equations are not decoration. A narrow-flange member with a heavy moment does reach them: at b_eff = 600 mm and M = 1,150 kNm, the same two-part block gives x = **334.3 mm** and A_s,req = **6,175 mm²** — 3.8 % of the web, a heavily congested 300 mm web. The workbook carries the switch moment M* and one illustrative web-branch case; the script carries the solver for other geometries.
 
 The Designer's Guide (§5.2.3) gives the same equilibrium as a decomposition that is far easier to do by hand: let the flange overhangs carry their own force and moment, then design the web as a rectangle for what is left.
 
@@ -273,6 +273,8 @@ Quadrupling the beam spacing quadruples the slab available, yet A_s,req moves by
 | Clear bar spacing (§8.2(2)) | 38 mm | 25 mm | 0.66 | ✅ |
 | Support M_Rd, 4H25 (§9.2.1.2(1)) | 404.1 kNm | 52.1 kNm | 0.13 | ✅ |
 
+**Ratio convention.** The ratio column mixes four definitions by design. Strength rows (M_Rd, support) are demand/capacity; the steel and spacing rows are required-or-minimum/provided (A_s required, A_s,min span, clear spacing); the λx, x/d, σ_s and A_s,max rows are provided/limit; the A_s,min support row is provided/minimum. The ε_s row is provided/limit and passes when ≥ 1.
+
 ## What This Post Does Not Cover
 
 Shear, crack width and column design have their own worked examples in this series. Deflection is not checked — the T-section's stiffness benefit is real, but it needs b_eff in the serviceability model; the Designer's Guide's Table 8.1 tabulates cracked-section x/d and I for flanged beams if you need them. Anchorage and curtailment, continuous beams and the spreading of hogging steel over the flange (§9.2.1.2(2); the guide's Fig. 10.14 shows the arrangement), transverse reinforcement in the flange, fire and seismic design are all outside this example. The flange is assumed composite and its transverse reinforcement (the slab's own) intact, per §5.3.2.1(1)P.
@@ -281,7 +283,7 @@ Shear, crack width and column design have their own worked examples in this seri
 
 📥 [Download the full calculation spreadsheet](/assets/ec2-flanged-beam-bending.xlsx)
 
-The workbook carries every value in this post — inputs, the effective width terms, the branch check, the quadratic, the bar options, the detailing and the support check — as values only. It is free, no email gate. If something in it does not reconcile with your own calculation, email me at hugo@civion.cloud and I will look at it.
+The workbook carries the worked values, the switch moment M* and one illustrative web-branch case — the inputs, the effective width terms, the branch check, the quadratic, the bar options, the detailing and the support check — as values only. The script carries the solver for other geometries. It is free, no email gate. If something in it does not reconcile with your own calculation, email me at hugo@civion.cloud and I will look at it.
 
 ## What I'm Building
 
