@@ -135,24 +135,24 @@ The Eq (7.9) value governs. In most beams the floor does not control; it exists 
 
 s_r,max = k₃ c + k₁ k₂ k₄ φ/ρ_p,eff
 
-with k₁ = 0.8 (high-bond bars), k₂ = 0.5 (bending), k₃ = 3.4, k₄ = 0.425 — the CEN recommended values:
+with k₁ = 0.8 (high-bond bars), k₂ = 0.5 (bending), k₃ = 3.4, k₄ = 0.425 — the CEN recommended values. Here c is the cover to the **longitudinal** bars (§7.3.4(3)), not the nominal cover to the links: c = 35 + 8 = 43 mm.
 
-- k₃ c = 3.4 × 35 = 119.0 mm
+- k₃ c = 3.4 × 43 = 146.2 mm
 - k₁ k₂ k₄ φ/ρ_p,eff = 0.8 × 0.5 × 0.425 × 25/0.0472 = 90.1 mm
 
-s_r,max = **209.1 mm**
+s_r,max = **236.3 mm**
 
 Before using Eq (7.11), confirm the bars are closely spaced enough for it to apply. Clear spacing:
 
 (300 − 2 × 35 − 2 × 8 − 4 × 25)/3 = **38 mm**
 
-The limit is 5(c + φ/2) = 5 × (35 + 12.5) = 237.5 mm. The bars are well within it, so Eq (7.11) applies under the CEN text.
+The limit is 5(c + φ/2) = 5 × (43 + 12.5) = 277.5 mm. The bars are well within it, so Eq (7.11) applies under the CEN text.
 
 ### Step 7: Crack Width — Eq (7.8)
 
-w_k = s_r,max (ε_sm − ε_cm) = 209.1 × 0.806 × 10⁻³ = **0.169 mm**
+w_k = s_r,max (ε_sm − ε_cm) = 236.3 × 0.806 × 10⁻³ = **0.191 mm**
 
-Against the 0.4 mm limit, the ratio is 0.42 — the section passes with margin. XC1 is a dry internal exposure: Table 7.1N sets 0.4 mm here as an appearance limit, not a durability one.
+Against the 0.4 mm limit, the ratio is 0.476 — the section passes with margin. XC1 is a dry internal exposure: Table 7.1N sets 0.4 mm here as an appearance limit, not a durability one.
 
 ### Step 8: Two Cross-Checks
 
@@ -168,8 +168,8 @@ Against the 0.4 mm limit, the ratio is 0.42 — the section passes with margin. 
 | σ_s under M_qp | 192.9 MPa | — | — | — |
 | h_c,eff | 138.75 mm | — | — | — |
 | ρ_p,eff | 4.72% | — | — | — |
-| s_r,max, Eq (7.11) | 209.1 mm | — | — | — |
-| w_k, Eq (7.8) | 0.169 mm | 0.400 mm | 0.42 | ✅ |
+| s_r,max, Eq (7.11) | 236.3 mm | — | — | — |
+| w_k, Eq (7.8) | 0.191 mm | 0.400 mm | 0.476 | ✅ |
 | Bar diameter, Table 7.2N | 25 mm | ≈33.4 mm | 0.75 | ✅ |
 | w_k using Eq (7.14) | 0.449 mm | 0.400 mm | 1.12 | ❌ (NA-dependent) |
 

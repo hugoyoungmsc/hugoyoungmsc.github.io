@@ -120,5 +120,5 @@
 <!-- result -->
 <text x="680" y="330" font-size="11" fill="#222" text-anchor="middle">M_Rd = 853.7 × 535.4 = 457.0 kNm</text>
 <text x="680" y="348" font-size="11" fill="#222" text-anchor="middle">M_Ed = 347.6 kNm → utilisation 0.76</text>
-<text x="680" y="366" font-size="10.5" fill="#666" text-anchor="middle">ε_s = 80.1 ‰ ≫ ε_yd = 2.17 ‰: steel yields</text>
+<text x="680" y="366" font-size="10.5" fill="#666" text-anchor="middle">σ_s at M_Ed ≈ 335 MPa; at M_Rd ε_s = 80.1 ‰ (capped at f_yd)</text>
 </svg>

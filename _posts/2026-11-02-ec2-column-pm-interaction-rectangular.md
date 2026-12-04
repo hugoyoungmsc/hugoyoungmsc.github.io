@@ -99,7 +99,7 @@ The section forces are then:
 
 where `d_s,t`, `d_s,c` and `d_c` are the distances of the tensile steel, compressive steel and concrete resultants from the compression face. Change `x`, and you get another point on the interaction diagram.
 
-### Step 4: One Complete Point — x = 134.70 mm
+### Step 4: One Complete Point — x = 132.40 mm
 
 The design axial force is 800 kN. Because N increases monotonically with x, a bisection finds the depth that gives that N:
 
@@ -107,13 +107,13 @@ The design axial force is 800 kN. Because N increases monotonically with x, a bi
 |--------|--------|---------|
 | 120 | 671.3 | 226.0 |
 | 150 | 920.7 | 252.2 |
-| **134.70** | **800.0** | **240.3** |
+| **132.40** | **800.0** | **241.1** |
 
-At `x = 134.70 mm`, the stress-block depth is `λx = 0.8 × 134.70 = 107.76 mm`.
+At `x = 132.40 mm`, the stress-block depth is `λx = 0.8 × 132.40 = 105.92 mm`.
 
 **Top bars** at `d_i = 55.5 mm`:
 
-`ε_s = −3.5 × (1 − 55.5/134.70) = −2.058 ‰`
+`ε_s = −3.5 × (1 − 55.5/132.40) = −2.033 ‰`
 
 `σ_s = max(−434.8, −2.058 × 200) = −411.6 MPa`
 
@@ -125,7 +125,7 @@ The bar is inside the compression block (`55.5 < 107.76`), so deduct the concret
 
 **Bottom bars** at `d_i = 344.5 mm`:
 
-`ε_s = −3.5 × (1 − 344.5/134.70) = +5.452 ‰`
+`ε_s = −3.5 × (1 − 344.5/132.40) = +5.607 ‰`
 
 `σ_s = min(434.8, 5.452 × 200) = +434.8 MPa` (yield)
 
@@ -145,9 +145,9 @@ The block centroid is at `λx/2 = 53.88 mm` from the compression face.
 
 `N = −(−384.4 + 426.8 − 842.4) = 800.0 kN` ✓
 
-`M_Rd = [426.8 × (344.5 − 200) + (−384.4) × (55.5 − 200) + (−842.4) × (53.88 − 200)] / 1000 = 240.3 kNm`
+`M_Rd = [426.85 × (344.5 − 200) + (−379.51) × (55.5 − 200) + (−847.34) × (52.96 − 200)] / 1000 = 241.1 kNm`
 
-So at `N_Ed = 800 kN`, the section resists `M_Rd = 240.3 kNm`.
+So at `N_Ed = 800 kN`, the section resists `M_Rd = 241.1 kNm`.
 
 ### Step 5: Build the Interaction Diagram
 
@@ -157,21 +157,21 @@ Repeat the calculation for x from near zero to a depth beyond the section. The k
 |-------|--------|--------|---------|---------------|
 | Pure tension | → 0 | −853.7 | 0 | All steel yields in tension |
 | Pure bending | 59.49 | 0 | 135.4 | No axial force |
-| Balanced | 212.51 | 1,320.8 | 274.7 | Bottom steel reaches ε_yd as concrete reaches ε_cu3 |
-| Design point | 134.70 | 800.0 | 240.3 | M_Rd at N_Ed |
+| Balanced | 212.51 | 1,340.4 | 276.9 | Bottom steel reaches ε_yd as concrete reaches ε_cu3 |
+| Design point | 132.40 | 800.0 | 241.1 | M_Rd at N_Ed |
 | Squash load (upper bound) | → ∞ | 4,014.4 | 0 | All steel at f_yd; see note below |
 
-The curve rises from pure tension, passes through pure bending at 135.4 kNm, peaks at the balanced point (274.7 kNm at 1,320.8 kN), then falls as the axial force increases. Below the balanced point the section is **tension-controlled** — the bottom steel yields before the concrete crushes. Above it, the section is **compression-controlled** — the concrete crushes while the bottom steel is still elastic.
+The curve rises from pure tension, passes through pure bending at 135.4 kNm, peaks at the balanced point (276.9 kNm at 1,340.4 kN), then falls as the axial force increases. Below the balanced point the section is **tension-controlled** — the bottom steel yields before the concrete crushes. Above it, the section is **compression-controlled** — the concrete crushes while the bottom steel is still elastic.
 
 ![P-M interaction diagram — 400 × 400 mm column with 4H25 under axial force and uniaxial bending](/assets/ec2-column-pm-interaction.svg)
 
-One note on the top of the curve: the squash load of 4,014.4 kN assumes every bar has reached `f_yd` in compression. The strain-compatibility curve uses the actual steel strains, which are limited by ε_c3 in the fully compressed state, so it approaches — but does not quite reach — that upper bound. The design point at 800 kN is far below this region.
+One note on the top of the curve: the squash load of 4,014.4 kN assumes every bar has reached `f_yd` in compression. The strain-compatibility curve uses the actual steel strains, which are limited by ε_c3 in the fully compressed state; its x → ∞ limit is ≈3,848 kN, so it approaches — but does not reach — the 4,014 kN upper bound. The design point at 800 kN is far below this region.
 
 ### Step 6: Check the Design Point
 
-`M_Ed / M_Rd = 180 / 240.3 = 0.75 ≤ 1.0` ✓
+`M_Ed / M_Rd = 180 / 241.1 = 0.75 ≤ 1.0` ✓
 
-The design point is inside the envelope. For context, a moment of 250 kNm at the same axial force would give `250 / 240.3 = 1.04` — outside the curve. The section would need more reinforcement or a larger depth.
+The design point is inside the envelope. For context, a moment of 250 kNm at the same axial force would give `250 / 241.1 = 1.04` — outside the curve. The section would need more reinforcement or a larger depth.
 
 Minimum eccentricity, §6.1(4):
 
@@ -203,7 +203,7 @@ Not covered here: slenderness and second-order effects (§5.8), biaxial bending,
 
 | Check | Required | Provided | Ratio | Pass? |
 |-------|----------|----------|-------|-------|
-| M_Ed ≤ M_Rd at N_Ed | 180 kNm | 240.3 kNm | 0.75 | ✅ |
+| M_Ed ≤ M_Rd at N_Ed | 180 kNm | 241.1 kNm | 0.75 | ✅ |
 | N_Ed ≤ N_Rd,max | 800 kN | 4,014 kN | 0.20 | ✅ |
 | A_s,min (§9.5.2(2)) | 320 mm² | 1,963.5 mm² | 0.16 | ✅ |
 | A_s,max (§9.5.2(3)) | 6,400 mm² | 1,963.5 mm² | 0.31 | ✅ |

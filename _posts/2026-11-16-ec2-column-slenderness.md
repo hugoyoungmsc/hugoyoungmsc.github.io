@@ -19,7 +19,7 @@ A 300 × 300 column carrying 1 500 kN over a 3.9 m clear storey height looks unr
 - §5.8.8.2(2), Eq (5.32): equivalent first-order moment M₀e = 0.6M₀₂ + 0.4M₀₁ ≥ 0.4M₀₂
 - §5.8.8.2(3), Eq (5.33): nominal second-order moment M₂ = N_Ed·e₂, with e₂ = (1/r)·l₀²/c
 - §5.8.8.2(4): c = 10 (≈ π²) normally; 8 is the lower limit for a constant first-order moment
-- §6.1(4): minimum eccentricity e₀ = h/30, not less than 20 mm, for symmetrically reinforced sections in compression
+- §6.1(4): minimum eccentricity e₀ = h/30, not less than 20 mm, for cross-sections loaded by the compression force
 - §5.8.8.3(1), Eq (5.34): curvature 1/r = K_r·K_φ·1/r₀, with 1/r₀ = ε_yd/(0.45d)
 - §5.8.8.3(3), Eq (5.36): K_r = (n_u − n)/(n_u − n_bal) ≤ 1.0, n_bal = n at maximum moment resistance (0.4 may be used)
 - §5.8.8.3(4), Eq (5.37): K_φ = 1 + β·φ_ef ≥ 1, with β = 0.35 + f_ck/200 − λ/150
@@ -77,7 +77,7 @@ k/(0.45 + k) = 0.75/1.20 = 0.625
 
 l₀ = 0.5 × 3 900 × √(1.625 × 1.625) = 0.5 × 3 900 × 1.625 = **3 169 mm**
 
-That is 0.812·l. The 0.75 value assumes beams at the joints provide roughly three quarters of the column's own rotational stiffness. On a job where the beams are shallower than the column, k approaches 1.0 and l₀ grows; this is the single input in the whole calculation most worth checking against the actual frame.
+That is 0.812·l. Here k₁ = k₂ = 0.75 is the column/joint stiffness ratio in Eq (5.15): the joint is about 1.33 times as stiff as the column, which matches the Designers' Guide Example 7.1 assumption. (Guide Table 7.1 condition 1 is a different route: it gives l₀ = 0.75l = 2,925 mm directly.) On a job where the beams are shallower than the column, k approaches 1.0 and l₀ grows; this is the single input in the whole calculation most worth checking against the actual frame.
 
 ### Step 3: Slenderness Ratio and the Limit
 
@@ -104,7 +104,7 @@ There is a shortcut worth knowing. If φ_ef is unknown, A may be taken as 0.7; i
 
 That is more conservative than this column needs, because we do know φ_ef = 0.9. The expression is often quoted as a standalone formula; it is Eq (5.13N) with the default parameters substituted, not a second rule in the code. Either value classifies this column as slender.
 
-The choice of B does not change the conclusion either. Using the final 4H25 reinforcement, B = √(1 + 2ω) = 1.39, which raises the limit to 20 × 0.847 × 1.39 × 1.085/0.913 = **28.0**. The column is still slender at 36.6 > 28.0.
+The choice of B does not change the conclusion either. Using the final 4H25 reinforcement, B = √(1 + 2ω) = 1.3959, which rounds to 1.40 and raises the limit to 20 × 0.847 × 1.3959 × 1.0846/0.9129 = **28.2**. The column is still slender at 36.6 > 28.2.
 
 ### Step 4: First-Order Moments, Including Imperfections
 
@@ -134,7 +134,7 @@ n_u = 1 + ω = **1.474**
 
 K_r = (n_u − n)/(n_u − n_bal) = (1.474 − 0.833)/(1.474 − 0.40) = **0.597**
 
-n_bal is the value of n at the section's maximum moment resistance, and §5.8.8.3(3) permits the value 0.40 to be used. For this section the maximum moment resistance — 142.0 kNm — occurs at n = 0.38 (x = 150.8 mm), so 0.40 is marginally on the safe side: it raises K_r from 0.586 to 0.597.
+n_bal is the value of n at the section's maximum moment resistance, and §5.8.8.3(3) permits the value 0.40 to be used. For this section the maximum moment resistance — 143.7 kNm — occurs at n = 0.391 (x = 150.8 mm), so 0.40 is marginally on the safe side: it raises K_r from 0.592 to 0.597.
 
 β = 0.35 + f_ck/200 − λ/150 = 0.35 + 0.15 − 0.244 = **0.256**
 
@@ -166,11 +166,11 @@ The second-order moment is 33% of the first-order moment. That is what the slend
 
 ### Step 7: The Section Check
 
-The moment alone does not tell you whether the column works — the axial load changes the available moment capacity. This is the same strain-compatibility calculation as the [EC2 §6.1 column P-M post](/2026/11/02/ec2-column-pm-interaction-rectangular.html), read at a different point on the curve. At N_Ed = 1 500 kN it gives a neutral-axis depth x = 236.6 mm and a resistance of:
+The moment alone does not tell you whether the column works — the axial load changes the available moment capacity. This is the same strain-compatibility calculation as the [EC2 §6.1 column P-M post](/2026/11/02/ec2-column-pm-interaction-rectangular.html), read at a different point on the curve. At N_Ed = 1 500 kN it gives a neutral-axis depth x = 234.1 mm and a resistance of:
 
-M_Rd = **102.5 kNm** at N_Ed = 1 500 kN
+M_Rd = **104.7 kNm** at N_Ed = 1 500 kN
 
-M_Ed/M_Rd = 88.7/102.5 = **0.87** — the section passes.
+M_Ed/M_Rd = 88.7/104.7 = **0.85** — the section passes.
 
 Two other checks confirm the section is sensible. The squash load is N_Rd = f_cd(A_c − A_s) + f_yd·A_s = 2 614 kN, so the column is working at 57% of its axial capacity. And the reinforcement, ρ = 2.18%, sits comfortably between the §9.5.2 limits of 0.2% and 4% (A_s,min = 345 mm², A_s,max = 3 600 mm²).
 
@@ -180,9 +180,9 @@ Two other checks confirm the section is sensible. The squash load is N_Rd = f_cd
 
 M_Ed = M₀Ed·[1 + (π²/8)/(N_B/N_Ed − 1)] = 66.9 × [1 + 1.234/(3.705 − 1)] = **97.4 kNm**
 
-That is 10% above the nominal curvature answer, and the utilisation rises to 0.95. Both methods pass, but the margin is no longer comfortable. When two permitted methods differ by 10%, the honest design value is the higher one unless you have a reason to prefer the lower.
+That is 10% above the nominal curvature answer, and the utilisation rises to 0.93. Both methods pass, but the margin is no longer comfortable. When two permitted methods differ by 10%, the honest design value is the higher one unless you have a reason to prefer the lower.
 
-**Sensitivity to c.** The factor c in the e₂ expression depends on the curvature distribution, not the first-order moment. §5.8.8.2(4) says c = 10 (≈ π²) is normally used for a constant cross-section, and that 8 is a lower limit corresponding to a constant first-order moment. This column's first-order moment varies from 40 to 65 kNm, so c = 10 applies. For reference, c = 8 would give e₂ = 18.2 mm and M_Ed = 94.2 kNm — a utilisation of 0.92. The choice moves the answer by about 6%, which is worth stating rather than burying in a spreadsheet cell.
+**Sensitivity to c.** The factor c in the e₂ expression depends on the curvature distribution, not the first-order moment. §5.8.8.2(4) says c = 10 (≈ π²) is normally used for a constant cross-section, and that 8 is a lower limit corresponding to a constant first-order moment. This column's first-order moment varies from 40 to 65 kNm, so c = 10 applies. For reference, c = 8 would give e₂ = 18.2 mm and M_Ed = 94.2 kNm — a utilisation of 0.90. The choice moves the answer by about 6%, which is worth stating rather than burying in a spreadsheet cell.
 
 ## Result Summary
 
@@ -191,9 +191,9 @@ That is 10% above the nominal curvature answer, and the utilisation rises to 0.9
 | λ vs λ_lim | 36.6 | 22.2 | 1.65 | Slender — second order required |
 | M₀Ed | 66.9 kNm | — | — | First order + imperfection |
 | M₂ | 21.8 kNm | — | — | Second order |
-| M_Ed (nominal curvature) | 88.7 kNm | 102.5 kNm | 0.87 | ✅ |
-| M_Ed (c = 8, lower limit) | 94.2 kNm | 102.5 kNm | 0.92 | ✅ |
-| M_Ed (magnifier) | 97.4 kNm | 102.5 kNm | 0.95 | ✅ |
+| M_Ed (nominal curvature) | 88.7 kNm | 104.7 kNm | 0.85 | ✅ |
+| M_Ed (c = 8, lower limit) | 94.2 kNm | 104.7 kNm | 0.90 | ✅ |
+| M_Ed (magnifier) | 97.4 kNm | 104.7 kNm | 0.93 | ✅ |
 | N_Ed/N_Rd,squash | 1 500 kN | 2 614 kN | 0.57 | ✅ |
 | ρ | 2.18% | 0.2–4% | — | ✅ |
 
