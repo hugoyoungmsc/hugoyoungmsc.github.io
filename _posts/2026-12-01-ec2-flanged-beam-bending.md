@@ -154,13 +154,13 @@ M_Rd = T × z = 853.7 × 535.4 / 1,000 = **457.0 kNm**
 
 Utilisation: M_Ed / M_Rd = 347.6 / 457.0 = **0.76** ✓
 
-Steel strain from strain compatibility (§6.1(2)):
+Steel strain at the ultimate limit state (concrete at ε_cu3), from strain compatibility (§6.1(2)):
 
-ε_s = ε_cu3 × (d − x) / x = 3.5 × (544.5 − 22.8) / 22.8 = **80.1 ‰**
+ε_s = ε_cu3 × (d − x) / x = 3.5 × (544.5 − 22.8) / 22.8 = **80.1 ‰** (hypothetical, capped at f_yd)
 
-That is about 37 times ε_yd. The section yields so far from the balanced point that the concrete never approaches crushing; the flange has moved the neutral axis from 149 mm (the rectangular section's required x) to 17 mm.
+That is about 37 times ε_yd — but it is the strain at **M_Rd**, not at M_Ed. At M_Ed the section is elastic: the cracked transformed section gives σ_s ≈ 335 MPa and ε_s ≈ 1.68 ‰, below ε_yd = 2.174 ‰. M_Rd is defined with the concrete at ε_cu3, so the concrete does reach crushing there; the flange has moved the neutral axis from 149 mm (the rectangular section's required x) to 17 mm, which is why the steel strain at M_Rd is so large.
 
-The ductility limit comes from §5.5(4), Eq (5.10a). With k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) = 1.25 at ε_cu2 = 3.5 ‰, no redistribution (δ = 1) gives x_u/d ≤ 0.448. Provided x/d = 22.8/544.5 = **0.042** — an order of magnitude clear of the limit.
+A conservative ductility screen uses the §5.5(4) δ = 1 limit, Eq (5.10a) — for a simply supported beam it is a screen, not a redistribution requirement. With k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) = 1.25 at ε_cu2 = 3.5 ‰, no redistribution (δ = 1) gives x_u/d ≤ 0.448. Provided x/d = 22.8/544.5 = **0.042** — an order of magnitude clear of the limit.
 
 ### Step 8: When the Block Drops into the Web
 
@@ -214,23 +214,23 @@ The minimum is max(1.0 × 25, 20 + 5, 20) = **25 mm** with 20 mm aggregate, so 3
 
 ### Step 10: The Support Section
 
-The flange is in tension at the support, so for hogging it does not exist: the section is a plain 300 mm web. And EC2 does not let a simply supported beam pretend to be pinned, §9.2.1.2(1): in monolithic construction the support section is designed for partial fixity of at least β₁ = 0.15 of the maximum span moment (Note 1; Note 2 keeps the §9.2.1.1(1) minimum).
+The flange is in tension at the support. The compression block for the support moment sits in the 300 mm web, but the tension zone includes the flange: the §9.2.1.1(1) minimum is checked on b_t = b_eff = 2,340 mm, not on the web alone (the web-only reduction applies only when the flange is in compression). EC2 §9.2.1.2(1) does not let a simply supported beam pretend to be pinned: in monolithic construction the support section is designed for partial fixity of at least β₁ of the maximum span moment. β₁ is a National Annex parameter; we adopt 0.15 as the design assumption.
 
 M_fix = 0.15 × 347.6 = **52.1 kNm**
 
-With 2H16 top bars, d_top = 600 − 35 − 8 − 16/2 = **549 mm**. On the 300 mm web:
+With 4H25 top bars, d_top = 600 − 35 − 8 − 25/2 = 544.5 mm. On the 300 mm web:
 
-20 × 300 × 0.8x × (549 − 0.4x) = 52.1 × 10⁶
+20 × 300 × 0.8x × (544.5 − 0.4x) = 52.1 × 10⁶
 
-4,800x × (549 − 0.4x) = 52.1 × 10⁶
+4,800x × (544.5 − 0.4x) = 52.1 × 10⁶
 
-x = **20.1 mm**, z = 549 − 8.0 = **541.0 mm**
+x = **20.3 mm**, z = 544.5 − 8.1 = **536.4 mm**
 
-A_s,req = 20 × 300 × 0.8 × 20.1 / 434.8 = **222 mm²**
+A_s,req = 20 × 300 × 0.8 × 20.3 / 434.8 = **224 mm²**
 
-2H16 = 402 mm². With x = 36.4 mm the lever arm is 534.4 mm, so M_Rd = 174.8 × 534.4 / 1,000 = **93.4 kNm**, utilisation **0.56** ✓.
+4H25 = 1,963.5 mm². With x = 177.9 mm the lever arm is 473.4 mm, so M_Rd = 853.7 × 473.4 / 1,000 = **404.1 kNm**, utilisation **0.13** ✓.
 
-Keep the two requirements apart. The 15 % is a strength requirement on the section — a moment, not a minimum-steel rule; the §9.2.1.1(1) minimum is separate, and on d_top = 549 mm it gives 248 mm², which 402 mm² clears. The Designer's Guide expresses the 15 % requirement in area terms, as 0.15 × A_st,span (Fig. 10.12); taken on the required span steel that is 0.15 × 1,487 = 223 mm², matching the 222 mm² above. The two references agree, and the clause's form — the moment — is the one checked here.
+Keep the two requirements apart. The 15 % is a strength requirement on the section — a moment, not a minimum-steel rule. The §9.2.1.1(1) minimum is separate and governs the support bar choice: on b_t = b_eff = 2,340 mm and d_top = 544.5 mm it gives **1,919 mm²**, which 2H16 (402 mm²) does not clear; 4H25 (1,963.5 mm²) does. The Designer's Guide expresses the 15 % requirement in area terms, as 0.15 × A_st,span (Fig. 10.12); taken on the required span steel that is 0.15 × 1,487 = 223 mm², matching the 224 mm² above. Strength is met with large margin; the minimum steel is what sets the support bars.
 
 Shear is unaffected: the resistance takes b_w = 300 mm, so the H8 links at 250 mm centres from the shear post stand unchanged.
 
@@ -265,11 +265,13 @@ Quadrupling the beam spacing quadruples the slab available, yet A_s,req moves by
 | A_s required | 1,487 mm² | 1,963.5 mm² (4H25) | 0.76 | ✅ |
 | λx within flange | 18.2 mm | h_f = 180 mm | 0.10 | ✅ |
 | x/d provided | 0.042 | 0.448 (§5.5(4), δ = 1) | 0.09 | ✅ |
-| ε_s at M_Ed | 80.1 ‰ | ε_yd = 2.174 ‰ | 36.8 | ✅ |
-| A_s,min (§9.2.1.1(1), b_t = web) | 1,963.5 mm² | 246 mm² | 0.13 | ✅ |
+| ε_s at M_Rd (hypothetical) | 80.1 ‰ | ε_yd = 2.174 ‰ | 36.8 | ✅ |
+| σ_s at M_Ed | ≈335 MPa | f_yd = 434.8 MPa | 0.77 | ✅ |
+| A_s,min span (§9.2.1.1(1), b_t = web, sagging) | 1,963.5 mm² | 246 mm² | 0.13 | ✅ |
+| A_s,min support (§9.2.1.1(1), b_t = b_eff, hogging) | 1,963.5 mm² | 1,919 mm² | 1.02 | ✅ |
 | A_s,max (§9.2.1.1(3), gross T) | 1,963.5 mm² | 21,888 mm² | 0.09 | ✅ |
 | Clear bar spacing (§8.2(2)) | 38 mm | 25 mm | 0.66 | ✅ |
-| Support M_Rd, 2H16 (§9.2.1.2(1)) | 93.4 kNm | 52.1 kNm | 0.56 | ✅ |
+| Support M_Rd, 4H25 (§9.2.1.2(1)) | 404.1 kNm | 52.1 kNm | 0.13 | ✅ |
 
 ## What This Post Does Not Cover
 

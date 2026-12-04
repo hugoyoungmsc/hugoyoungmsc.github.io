@@ -68,9 +68,9 @@ The V_Rd,c formula needs the longitudinal tension ratio ρ_l, so the bending des
 
 K = M_Ed / (b d² f_ck) = 347.6×10⁶ / (300 × 544.5² × 30) = **0.130** ≤ 0.167 — no compression steel needed
 
-z = d × [0.5 + √(0.25 − K/1.134)] = **472 mm**
+z = d × [0.5 + √(0.25 − K/(2·α_cc/γ_C))] = 544.5 × [0.5 + √(0.25 − 0.130/1.333)] = **484.7 mm**
 
-A_s = M_Ed / (f_yd × z) = 347.6×10⁶ / (435 × 472) = **1692 mm²** → provide **4H25 (1963 mm²)**
+A_s = M_Ed / (f_yd × z) = 347.6×10⁶ / (435 × 484.7) = **1,649 mm²** → provide **4H25 (1963 mm²)**
 
 Checks: A_s,min = 0.26 × 2.9 × 300 × 544.5 / 500 = 246 mm² ✓ (governs over the 0.0013·b·d = 212 mm² floor, §9.2.1.1(1)); A_s,max = 0.04 × 300 × 600 = 7200 mm² ✓ (§9.2.1.1(3))
 
