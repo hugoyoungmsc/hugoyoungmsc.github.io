@@ -60,7 +60,7 @@ Strain limits from Table 3.1 and §6.1(3)P:
 
 `ε_cu3 = 3.5 ‰` (compression) and `ε_c3 = 1.75 ‰`
 
-Steel modulus `E_s = 200,000 MPa` (§3.2.7(2), Fig 3.8). The steel yields at `ε_yd = f_yd/E_s = 2.174 ‰`.
+Steel modulus `E_s = 200,000 MPa` (§3.2.7(4)). The steel yields at `ε_yd = f_yd/E_s = 2.174 ‰`.
 
 ### Step 2: Section and Bar Layout
 
@@ -105,8 +105,8 @@ The design axial force is 800 kN. N increases with x within each bar interval (t
 
 | x (mm) | N (kN) | M (kNm) |
 |--------|--------|---------|
-| 120 | 671.3 | 226.0 |
-| 150 | 920.7 | 252.2 |
+| 120 | 690.9 | 229.0 |
+| 150 | 940.4 | 254.9 |
 | **132.40** | **800.0** | **241.1** |
 
 At `x = 132.40 mm`, the stress-block depth is `λx = 0.8 × 132.40 = 105.92 mm`.
@@ -115,35 +115,33 @@ At `x = 132.40 mm`, the stress-block depth is `λx = 0.8 × 132.40 = 105.92 mm`.
 
 `ε_s = −3.5 × (1 − 55.5/132.40) = −2.033 ‰`
 
-`σ_s = max(−434.8, −2.058 × 200) = −411.6 MPa`
+`σ_s = max(−434.8, −2.033 × 200) = −406.6 MPa`
 
-The bar is inside the compression block (`55.5 < 107.76`), so deduct the concrete stress of −20.0 MPa:
+The bar is inside the compression block (`55.5 < 105.92`), so deduct the concrete stress of −20.0 MPa:
 
-`σ_s,net = −411.6 − (−20.0) = −391.6 MPa`
+`σ_s,net = −406.6 − (−20.0) = −386.6 MPa`
 
-`F_top = 490.9 × (−391.6) / 1000 = −192.2 kN` per bar → **−384.4 kN** for two bars.
+`F_top = 490.9 × (−386.6) / 1000 = −189.8 kN` per bar → **−379.5 kN** for two bars.
 
 **Bottom bars** at `d_i = 344.5 mm`:
 
 `ε_s = −3.5 × (1 − 344.5/132.40) = +5.607 ‰`
 
-`σ_s = min(434.8, 5.452 × 200) = +434.8 MPa` (yield)
+`σ_s = min(434.8, 5.607 × 200) = +434.8 MPa` (yield)
 
 `F_bottom = 490.9 × 434.8 / 1000 = +213.4 kN` per bar → **+426.8 kN** for two bars.
 
-**Concrete**:
+**Concrete** (gross block; the displaced concrete at the bars is handled in the net steel stress above):
 
-`A_cg = b × λx = 400 × 107.76 = 43,104 mm²`
+`A_cg = b × λx = 400 × 105.92 = 42,367 mm²`
 
-Deduct the two top bars inside the block: `2 × 490.9 = 981.7 mm²`, leaving `42,122 mm²`.
+`C_c = −20.0 × 42,367 / 1000 = −847.3 kN`
 
-`C_c = −20.0 × 42,122 / 1000 = −842.4 kN`
-
-The block centroid is at `λx/2 = 53.88 mm` from the compression face.
+The block centroid is at `λx/2 = 52.96 mm` from the compression face.
 
 **Equilibrium**:
 
-`N = −(−384.4 + 426.8 − 842.4) = 800.0 kN` ✓
+`N = −(−379.5 + 426.8 − 847.3) = 800.0 kN` ✓
 
 `M_Rd = [426.85 × (344.5 − 200) + (−379.51) × (55.5 − 200) + (−847.34) × (52.96 − 200)] / 1000 = 241.1 kNm`
 

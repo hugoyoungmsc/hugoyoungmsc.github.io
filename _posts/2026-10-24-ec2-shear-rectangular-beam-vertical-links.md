@@ -68,7 +68,7 @@ f_ctm = **2.9 MPa** (Table 3.1, C30/37)
 
 The V_Rd,c formula needs the longitudinal tension ratio ρ_l, so the bending design is a prerequisite. Here it is in compact form (it gets its own full post):
 
-K = M_Ed / (b d² f_ck) = 347.6×10⁶ / (300 × 544.5² × 30) = **0.130** ≤ 0.167 — no compression steel needed
+K = M_Ed / (b d² f_ck) = 347.6×10⁶ / (300 × 544.5² × 30) = **0.130** ≤ 0.197 — the singly-reinforced limit for α_cc = 1.0 (0.167 applies on the α_cc = 0.85 basis) — no compression steel needed
 
 z = d × [0.5 + √(0.25 − K/(2·α_cc/γ_C))] = 544.5 × [0.5 + √(0.25 − 0.130/1.333)] = **484.7 mm**
 
@@ -92,7 +92,7 @@ Minimum (Eq 6.2b, with v_min from Eq 6.3N): v_min = 0.035 × 1.61^1.5 × √30 =
 
 V_Rd,c = 104.0 kN < V_Ed = 178.1 kN → **shear links are required**.
 
-For completeness, the absolute cap on V_Ed from §6.2.2(6): 0.5 × b_w × d × ν × f_cd = 0.5 × 300 × 544.5 × 0.528 × 20.0 = **862 kN** ✓
+For reference, §6.2.2(6) limits V_Ed ≤ 0.5·b_w·d·ν·f_cd for loads applied within 0.5d–2d of the support face: 0.5 × 300 × 544.5 × 0.528 × 20.0 = **862 kN** ✓ — not governing here, and not an absolute cap on V_Rd,max.
 
 ### Step 5: Strut Check — V_Rd,max
 

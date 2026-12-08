@@ -18,7 +18,7 @@ A 300 × 300 column carrying 1 500 kN over a 3.9 m clear storey height looks unr
 - §5.2(7), Eq (5.2): geometric imperfection, e_i = θ_i·l₀/2, simplified to l₀/400 for isolated columns in braced systems
 - §5.8.8.2(2), Eq (5.32): equivalent first-order moment M₀e = 0.6M₀₂ + 0.4M₀₁ ≥ 0.4M₀₂
 - §5.8.8.2(3), Eq (5.33): nominal second-order moment M₂ = N_Ed·e₂, with e₂ = (1/r)·l₀²/c
-- §5.8.8.2(4): c = 10 (≈ π²) normally; 8 is the lower limit for a constant first-order moment
+- §5.8.8.2(4): c = 10 (≈ π²) normally; when the first-order moment is constant, c may be reduced, with 8 the lower limit corresponding to a constant total moment
 - §6.1(4): minimum eccentricity e₀ = h/30, not less than 20 mm, for cross-sections loaded by the compression force
 - §5.8.8.3(1), Eq (5.34): curvature 1/r = K_r·K_φ·1/r₀, with 1/r₀ = ε_yd/(0.45d)
 - §5.8.8.3(3), Eq (5.36): K_r = (n_u − n)/(n_u − n_bal) ≤ 1.0, n_bal = n at maximum moment resistance (0.4 may be used)
@@ -85,7 +85,7 @@ The radius of gyration for a rectangular section is i = h/√12 = 300/3.464 = **
 
 λ = l₀/i = 3 169/86.6 = **36.6**
 
-Now the limit. §5.8.3.1(3), Eq (5.13N):
+Now the limit. §5.8.3.1(1) Note, Eq (5.13N):
 
 λ_lim = 20·A·B·C/√n
 
@@ -104,7 +104,7 @@ There is a shortcut worth knowing. If φ_ef is unknown, A may be taken as 0.7; i
 
 That is more conservative than this column needs, because we do know φ_ef = 0.9. The expression is often quoted as a standalone formula; it is Eq (5.13N) with the default parameters substituted, not a second rule in the code. Either value classifies this column as slender.
 
-The choice of B does not change the conclusion either. Using the final 4H25 reinforcement, B = √(1 + 2ω) = 1.3959, which rounds to 1.40 and raises the limit to 20 × 0.847 × 1.3959 × 1.0846/0.9129 = **28.2**. The column is still slender at 36.6 > 28.2.
+The choice of B does not change the conclusion either. Using the final 4H25 reinforcement, B = √(1 + 2ω) = 1.3959 ≈ 1.40, which raises the limit to 20 × 0.847 × 1.40 × 1.0846/0.9129 = **28.2** (28.11 with the unrounded 1.3959). The column is still slender at 36.6 > 28.2.
 
 ### Step 4: First-Order Moments, Including Imperfections
 
@@ -182,7 +182,7 @@ M_Ed = M₀Ed·[1 + (π²/8)/(N_B/N_Ed − 1)] = 66.9 × [1 + 1.234/(3.705 − 1
 
 That is 10% above the nominal curvature answer, and the utilisation rises to 0.93. Both methods pass, but the margin is no longer comfortable. When two permitted methods differ by 10%, the honest design value is the higher one unless you have a reason to prefer the lower.
 
-**Sensitivity to c.** The factor c in the e₂ expression depends on the curvature distribution, not the first-order moment. §5.8.8.2(4) says c = 10 (≈ π²) is normally used for a constant cross-section, and that 8 is a lower limit corresponding to a constant first-order moment. This column's first-order moment varies from 40 to 65 kNm, so c = 10 applies. For reference, c = 8 would give e₂ = 18.2 mm and M_Ed = 94.2 kNm — a utilisation of 0.90. The choice moves the answer by about 6%, which is worth stating rather than burying in a spreadsheet cell.
+**Sensitivity to c.** The factor c in the e₂ expression depends on the curvature distribution, not the first-order moment. §5.8.8.2(4) says c = 10 (≈ π²) is normally used for a constant cross-section, and that when the first-order moment is constant a lower value may be considered, with 8 the lower limit corresponding to a constant total moment. This column's first-order moment varies from 40 to 65 kNm, so c = 10 applies. For reference, c = 8 would give e₂ = 18.2 mm and M_Ed = 94.2 kNm — a utilisation of 0.90. The choice moves the answer by about 6%, which is worth stating rather than burying in a spreadsheet cell.
 
 ## Result Summary
 
