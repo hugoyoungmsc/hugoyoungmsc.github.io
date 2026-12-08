@@ -59,7 +59,7 @@ Compare this with the ultimate moment, 347.6 kNm. The service moment is 53% of i
 
 d = h − c_nom − φ_link − φ/2 = 600 − 35 − 8 − 12.5 = **544.5 mm**
 
-The same value used in the shear post. The 55.5 mm is the distance from the tension face to the bar centre; because the section is symmetric it is also the compression-face d′ used in the section analysis.
+The same value used in the shear post. The 55.5 mm is the distance from the tension face to the bar centre; by symmetry it is also the distance from the compression face to the top bar centre. There is no compression reinforcement, so d′ is not used in the section analysis.
 
 ### Step 3: Cracked Section — Neutral Axis and Steel Stress
 
@@ -177,7 +177,7 @@ Against the 0.4 mm limit, the ratio is 0.476 — the section passes with margin.
 
 📥 [Download the full calculation spreadsheet](/assets/ec2-crack-width-rectangular-beam.xlsx)
 
-The workbook carries the inputs, the step-by-step calculation and the notes — every intermediate value in this post, ready to compare against your own sheet. Fully free — no gate, no signup.
+The workbook carries the inputs, the step-by-step calculation and the notes for every design value in this post (the Eq (7.6N) adjusted φ_s = 34.6 mm is a hand check recorded in the worksheet), ready to compare against your own sheet. Fully free — no gate, no signup.
 
 ## What I'm Building
 

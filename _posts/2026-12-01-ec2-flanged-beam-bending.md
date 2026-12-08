@@ -2,7 +2,7 @@
 layout: post
 title: "EC2 §6.1: Flanged (T-) Beam Bending Design — Effective Flange Width and Moment Capacity (Free Download)"
 date: 2026-12-01
-description: "Step-by-step EC2 flanged (T-) beam design: effective flange width to §5.3.2.1, the flange/web branch of the stress block, bar selection against 347.6 kNm, minimum steel on the web, and the §9.2.1.2(1) support partial-fixity check. Free workbook."
+description: "Step-by-step EC2 flanged (T-) beam design: effective flange width to §5.3.2.1, the flange/web branch of the stress block, bar selection against 347.6 kNm, the sagging minimum steel on the web and the hogging minimum on b_eff, plus the §9.2.1.2(1) support partial-fixity check. Free workbook."
 tags: [EC2, bending, flanged, t-beam, effective width, worked example]
 ---
 
@@ -19,7 +19,7 @@ The same 6 m office beam as the shear and bending posts is not a rectangle: it c
 - §3.1.6(1)P, Eq (3.15): f_cd = α_cc · f_ck / γ_C — α_cc = 1.0 is the recommended value (check your National Annex)
 - §3.1.7(3), Eqs (3.19) and (3.21): rectangular stress block, λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa
 - §3.2.7(2) and (4): f_yd = f_yk / γ_S, E_s = 200 GPa
-- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis — δ ≥ k₁ + k₂·x_u/d; at δ = 1 this gives x_u/d ≤ 0.448 for C50/60. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members; this simply supported beam uses the δ = 1 value as a conservative screen.
+- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis — δ ≥ k₁ + k₂·x_u/d; at δ = 1 this gives x_u/d ≤ 0.448 for f_ck ≤ 50 MPa. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members; this simply supported beam uses the δ = 1 value as a conservative screen.
 - §9.2.1.1(1), Eq (9.1N): minimum steel, with b_t the mean width of the tension zone — for a T-beam with the flange in compression, only the web width counts
 - §9.2.1.1(3): maximum steel, A_s,max = 0.04·A_c (recommended)
 - §9.2.1.2(1), Notes 1 and 2: even on simple supports, the support section is designed for partial fixity of at least β₁ = 0.15 of the span moment, and the §9.2.1.1(1) minimum still applies
@@ -43,7 +43,7 @@ All values below are the EN 1992-1-1 recommended (CEN) values. Check your Nation
 | f_yk | 500 | MPa | B500B |
 | c_nom | 35 | mm | XC1, structural class S4 (as the shear post) |
 | Links | H8 | mm | Two legs |
-| Main bars | 4H25 | — | To be confirmed in Step 6 |
+| Main bars | 4H25 | — | Selected in Step 6 |
 | Max aggregate d_g | 20 | mm | For the spacing check |
 
 The loads are inherited deliberately: the series works one beam, and the T-section is what that beam has always been. At 4.5 m centres they correspond to about 7.8 kN/m² permanent and 4.4 kN/m² variable — an office floor with a heavy partitions allowance, not a warehouse. The series' earlier posts used a 5.0 m tributary width; this example uses 4.5 m so the inherited line loads correspond to a plausible office floor (judgment call 1).
@@ -154,11 +154,11 @@ M_Rd = T × z = 853.7 × 535.4 / 1,000 = **457.0 kNm**
 
 Utilisation: M_Ed / M_Rd = 347.6 / 457.0 = **0.76** ✓
 
-Steel strain at the ultimate limit state (concrete at ε_cu3), from strain compatibility (§6.1(2)):
+Steel strain at the ultimate limit state (concrete at ε_cu3), from strain compatibility (§6.1(2)P):
 
 ε_s = ε_cu3 × (d − x) / x = 3.5 × (544.5 − 22.8) / 22.8 = **80.1 ‰** (hypothetical, capped at f_yd)
 
-That is about 37 times ε_yd — but it is the strain at **M_Rd**, not at M_Ed. At M_Ed the section is elastic: the cracked transformed section gives σ_s ≈ 335 MPa and ε_s ≈ 1.68 ‰, below ε_yd = 2.174 ‰. M_Rd is defined with the concrete at ε_cu3, so the concrete does reach crushing there; the flange has moved the neutral axis from 149 mm (the rectangular section's required x) to 17 mm, which is why the steel strain at M_Rd is so large.
+That is about 37 times ε_yd — but it is the strain at **M_Rd**, not at M_Ed. At M_Ed the section is elastic: the cracked transformed section on b_eff = 2,340 mm gives σ_s ≈ 340 MPa and ε_s ≈ 1.70 ‰ (≈335 MPa / 1.68 ‰ if the full 4,500 mm slab width participates), both below ε_yd = 2.174 ‰. M_Rd is defined with the concrete at ε_cu3, so the concrete does reach crushing there; the flange has moved the neutral axis from 149 mm (the rectangular section's required x) to 17 mm, which is why the steel strain at M_Rd is so large.
 
 A conservative ductility screen uses the §5.5(4) δ = 1 limit, Eq (5.10a) — for a simply supported beam it is a screen, not a redistribution requirement. With k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) = 1.25 at ε_cu2 = 3.5 ‰, no redistribution (δ = 1) gives x_u/d ≤ 0.448. Provided x/d = 22.8/544.5 = **0.042** — an order of magnitude clear of the limit.
 
@@ -230,7 +230,7 @@ A_s,req = 20 × 300 × 0.8 × 20.3 / 434.8 = **224 mm²**
 
 4H25 = 1,963.5 mm². With x = 177.9 mm the lever arm is 473.4 mm, so M_Rd = 853.7 × 473.4 / 1,000 = **404.1 kNm**, utilisation **0.13** ✓.
 
-Keep the two requirements apart. The 15 % is a strength requirement on the section — a moment, not a minimum-steel rule. The §9.2.1.1(1) minimum is separate and governs the support bar choice: on b_t = b_eff = 2,340 mm and d_top = 544.5 mm it gives **1,919 mm²**, which 2H16 (402 mm²) does not clear; 4H25 (1,963.5 mm²) does. The Designer's Guide expresses the 15 % requirement in area terms, as 0.15 × A_st,span (Fig. 10.12); taken on the required span steel that is 0.15 × 1,487 = 223 mm², matching the 224 mm² above. Strength is met with large margin; the minimum steel is what sets the support bars.
+Keep the two requirements apart. The 15 % is a strength requirement on the section — a moment, not a minimum-steel rule. The §9.2.1.1(1) minimum is separate and governs the support bar choice: on b_t = b_eff = 2,340 mm and d_top = 544.5 mm it gives **1,921 mm²**, which 2H16 (402 mm²) does not clear; 4H25 (1,963.5 mm²) does. The Designer's Guide expresses the 15 % requirement in area terms, as 0.15 × A_st,span (Fig. 10.12); taken on the required span steel that is 0.15 × 1,487 = 223 mm², matching the 224 mm² above. Strength is met with large margin; the minimum steel is what sets the support bars.
 
 Shear is unaffected: the resistance takes b_w = 300 mm, so the H8 links at 250 mm centres from the shear post stand unchanged.
 
@@ -266,10 +266,10 @@ Quadrupling the beam spacing quadruples the slab available, yet A_s,req moves by
 | λx within flange | 18.2 mm | h_f = 180 mm | 0.10 | ✅ |
 | x/d provided | 0.042 | 0.448 (§5.5(4), δ = 1) | 0.09 | ✅ |
 | ε_s at M_Rd (hypothetical) | 80.1 ‰ | ε_yd = 2.174 ‰ | 36.8 | ✅ |
-| σ_s at M_Ed | ≈335 MPa | f_yd = 434.8 MPa | 0.77 | ✅ |
+| σ_s at M_Ed | ≈340 MPa (≈335 full-slab) | f_yd = 434.8 MPa | 0.78 | ✅ |
 | A_s,min span (§9.2.1.1(1), b_t = web, sagging) | 1,963.5 mm² | 246 mm² | 0.13 | ✅ |
-| A_s,min support (§9.2.1.1(1), b_t = b_eff, hogging) | 1,963.5 mm² | 1,919 mm² | 1.02 | ✅ |
-| A_s,max (§9.2.1.1(3), gross T) | 1,963.5 mm² | 21,888 mm² | 0.09 | ✅ |
+| A_s,min support (§9.2.1.1(1), b_t = b_eff, hogging) | 1,963.5 mm² | 1,921 mm² | 1.02 | ✅ |
+| A_s,max (§9.2.1.1(3), effective T) | 1,963.5 mm² | 21,888 mm² | 0.09 | ✅ |
 | Clear bar spacing (§8.2(2)) | 38 mm | 25 mm | 0.66 | ✅ |
 | Support M_Rd, 4H25 (§9.2.1.2(1)) | 404.1 kNm | 52.1 kNm | 0.13 | ✅ |
 
@@ -287,4 +287,4 @@ The workbook carries the worked values, the switch moment M* and one illustrativ
 
 ## What I'm Building
 
-A flanged beam exposes the quiet assumptions in a bending check: which width is in compression, whether the block stays in the flange, and where the flange stops existing. I'm building Civion's EC2 RC Column Section Designer to keep those assumptions visible — every intermediate value on the page, not just the utilisation. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+A flanged beam exposes the quiet assumptions in a bending check: which width is in compression, whether the block stays in the flange, and where the flange stops existing. I'm building Civion's EC2 Beam Designer to keep those assumptions visible — every intermediate value on the page, not just the utilisation. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
