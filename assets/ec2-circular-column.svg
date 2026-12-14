@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="ccTitle ccDesc" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="ccTitle">EC2 5.8.9 biaxial bending - circular 400 mm column</title>
+<desc id="ccDesc">400 mm circular column, six H25 bars, NEd 2500 kN. The §5.8.9(4) check gives 0.853 and the accurate M-M trace 0.953 at the demand. The true M-M surface is scalloped: the six-bar hexagon is about 4.2% weaker along the 30 degree directions than along the bar axes.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="230" y="34" font-size="15" font-weight="600" fill="#222" text-anchor="middle">Section, 6H25, demand point</text>
+<text x="230" y="52" font-size="10.5" fill="#666" text-anchor="middle">400 mm - 0.62 px/mm</text>
+<circle cx="230" cy="270" r="124.0" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<circle cx="230.0" cy="180.4" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<circle cx="307.6" cy="225.2" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<circle cx="307.6" cy="314.8" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<circle cx="230.0" cy="359.6" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<circle cx="152.4" cy="314.8" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<circle cx="152.4" cy="225.2" r="7" fill="#4f81bd" stroke="#2b4d73" stroke-width="0.8"/>
+<line x1="88.0" y1="270" x2="372.0" y2="270" stroke="#999" stroke-width="0.8"/>
+<line x1="230" y1="128.0" x2="230" y2="412.0" stroke="#999" stroke-width="0.8"/>
+<text x="376.0" y="274" font-size="10" fill="#666">y</text>
+<text x="236" y="124.0" font-size="10" fill="#666">z</text>
+<line x1="230" y1="246.34418107424614" x2="242.4" y2="246.34418107424614" stroke="#c0504d" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="242.4" y1="270" x2="242.4" y2="246.34418107424614" stroke="#c0504d" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="242.4" cy="246.3" r="4" fill="#c0504d"/>
+<text x="250.4" y="238.3" font-size="10" fill="#c0504d">N_Ed</text>
+<text x="234" y="260.3" font-size="9.5" fill="#c0504d">e_y = 20.0 mm</text>
+<text x="236.4" y="262" font-size="9.5" fill="#c0504d" text-anchor="end">e_z = 38.2 mm</text>
+<text x="230" y="440" font-size="9.5" fill="#666" text-anchor="middle">N_Ed = 2500 kN, M_Ed,y = 95.4, M_Ed,z = 50.0 kNm</text>
+<text x="230" y="456" font-size="9.5" fill="#666" text-anchor="middle">c_nom 35, H8 links, bars at d/h = 0.722</text>
+<text x="735" y="34" font-size="15" font-weight="600" fill="#222" text-anchor="middle">M_y-M_z interaction at N_Ed</text>
+<text x="735" y="52" font-size="10.5" fill="#666" text-anchor="middle">normalised by M_Rd in each direction</text>
+<line x1="642.5" y1="90" x2="642.5" y2="420" stroke="#eee" stroke-width="1"/>
+<line x1="560" y1="337.5" x2="890" y2="337.5" stroke="#eee" stroke-width="1"/>
+<text x="642.5" y="434" font-size="9" fill="#888" text-anchor="middle">0.25</text>
+<text x="554" y="340.5" font-size="9" fill="#888" text-anchor="end">0.25</text>
+<line x1="725.0" y1="90" x2="725.0" y2="420" stroke="#eee" stroke-width="1"/>
+<line x1="560" y1="255.0" x2="890" y2="255.0" stroke="#eee" stroke-width="1"/>
+<text x="725.0" y="434" font-size="9" fill="#888" text-anchor="middle">0.5</text>
+<text x="554" y="258.0" font-size="9" fill="#888" text-anchor="end">0.5</text>
+<line x1="807.5" y1="90" x2="807.5" y2="420" stroke="#eee" stroke-width="1"/>
+<line x1="560" y1="172.5" x2="890" y2="172.5" stroke="#eee" stroke-width="1"/>
+<text x="807.5" y="434" font-size="9" fill="#888" text-anchor="middle">0.75</text>
+<text x="554" y="175.5" font-size="9" fill="#888" text-anchor="end">0.75</text>
+<line x1="890.0" y1="90" x2="890.0" y2="420" stroke="#eee" stroke-width="1"/>
+<line x1="560" y1="90.0" x2="890" y2="90.0" stroke="#eee" stroke-width="1"/>
+<text x="890.0" y="434" font-size="9" fill="#888" text-anchor="middle">1</text>
+<text x="554" y="93.0" font-size="9" fill="#888" text-anchor="end">1</text>
+<line x1="560" y1="420" x2="898" y2="420" stroke="#333" stroke-width="1"/>
+<line x1="560" y1="420" x2="560" y2="82" stroke="#333" stroke-width="1"/>
+<text x="890" y="448" font-size="10" fill="#333" text-anchor="end">M_Edz / M_Rdz</text>
+<text x="558" y="76" font-size="10" fill="#333" text-anchor="middle">M_Edy / M_Rdy</text>
+<path d="M 890.0 420.0 L 889.9 414.2 L 889.8 408.5 L 889.5 402.7 L 889.2 397.0 L 888.7 391.2 L 888.2 385.5 L 887.5 379.8 L 886.8 374.1 L 885.9 368.4 L 885.0 362.7 L 883.9 357.0 L 882.8 351.4 L 881.5 345.8 L 880.2 340.2 L 878.8 334.6 L 877.2 329.0 L 875.6 323.5 L 873.8 318.0 L 872.0 312.6 L 870.1 307.1 L 868.1 301.7 L 866.0 296.4 L 863.8 291.1 L 861.5 285.8 L 859.1 280.5 L 856.6 275.3 L 854.0 270.2 L 851.4 265.1 L 848.6 260.0 L 845.8 255.0 L 842.9 250.0 L 839.9 245.1 L 836.8 240.3 L 833.6 235.5 L 830.3 230.7 L 827.0 226.0 L 823.5 221.4 L 820.0 216.8 L 816.5 212.3 L 812.8 207.9 L 809.1 203.5 L 805.2 199.2 L 801.3 194.9 L 797.4 190.8 L 793.3 186.7 L 789.2 182.6 L 785.1 178.7 L 780.8 174.8 L 776.5 170.9 L 772.1 167.2 L 767.7 163.5 L 763.2 160.0 L 758.6 156.5 L 754.0 153.0 L 749.3 149.7 L 744.5 146.4 L 739.7 143.2 L 734.9 140.1 L 730.0 137.1 L 725.0 134.2 L 720.0 131.4 L 714.9 128.6 L 709.8 126.0 L 704.7 123.4 L 699.5 120.9 L 694.2 118.5 L 688.9 116.2 L 683.6 114.0 L 678.3 111.9 L 672.9 109.9 L 667.4 108.0 L 662.0 106.2 L 656.5 104.4 L 651.0 102.8 L 645.4 101.2 L 639.8 99.8 L 634.2 98.5 L 628.6 97.2 L 623.0 96.1 L 617.3 95.0 L 611.6 94.1 L 605.9 93.2 L 600.2 92.5 L 594.5 91.8 L 588.8 91.3 L 583.0 90.8 L 577.3 90.5 L 571.5 90.2 L 565.8 90.1 L 560.0 90.0" fill="none" stroke="#999" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M 560.0 90.0 L 566.0 90.0 L 572.0 90.2 L 578.0 90.4 L 583.9 91.3 L 589.8 92.6 L 595.7 94.0 L 601.5 95.5 L 607.3 97.1 L 613.0 98.7 L 618.7 100.4 L 624.4 102.1 L 630.0 103.9 L 635.6 105.8 L 641.1 107.7 L 646.6 109.7 L 652.1 111.7 L 657.5 113.8 L 662.9 116.0 L 668.3 118.2 L 673.6 120.4 L 678.9 122.7 L 684.1 125.0 L 689.3 127.4 L 694.5 129.9 L 699.7 132.4 L 704.8 134.9 L 709.9 137.5 L 715.0 140.2 L 720.0 142.9 L 725.0 145.6 L 730.0 148.4 L 734.9 151.2 L 739.8 154.1 L 744.7 157.1 L 749.6 160.0 L 754.4 163.1 L 759.2 166.2 L 764.0 169.3 L 768.7 172.5 L 773.4 175.8 L 778.1 179.1 L 782.8 182.4 L 787.4 185.8 L 792.0 189.3 L 796.6 192.8 L 801.1 196.4 L 805.6 200.1 L 810.1 203.8 L 814.6 207.5 L 819.0 211.4 L 823.3 215.3 L 827.7 219.2 L 831.9 223.2 L 836.2 227.3 L 840.4 231.5 L 844.5 235.7 L 848.3 240.3 L 851.5 245.1 L 854.6 250.0 L 857.7 255.0 L 860.6 260.0 L 863.5 265.1 L 866.3 270.2 L 868.5 275.6 L 870.2 281.1 L 871.9 286.7 L 873.4 292.3 L 874.9 297.8 L 876.3 303.4 L 877.7 309.0 L 878.9 314.6 L 880.1 320.1 L 881.2 325.7 L 882.2 331.3 L 883.2 336.9 L 884.1 342.4 L 884.9 348.0 L 885.7 353.5 L 886.4 359.1 L 887.0 364.6 L 887.6 370.2 L 888.1 375.7 L 888.6 381.3 L 888.9 386.8 L 889.3 392.3 L 889.5 397.9 L 889.7 403.4 L 889.9 408.9 L 890.0 414.5 L 890.0 420.0" fill="none" stroke="#2F5597" stroke-width="2"/>
+<line x1="560.0" y1="420.0" x2="706.0" y2="152.5" stroke="#c0504d" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="706.0" cy="152.5" r="4.5" fill="#c0504d"/>
+<text x="715.0" y="156.5" font-size="10" fill="#c0504d">demand</text>
+<line x1="560" y1="469" x2="580" y2="469" stroke="#2F5597" stroke-width="2"/>
+<text x="585" y="472" font-size="9" fill="#333">true M-M surface (rotated NA, 1 deg steps)</text>
+<line x1="560" y1="484" x2="580" y2="484" stroke="#999" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="585" y="487" font-size="9" fill="#333">Eq (5.39) with a = 2</text>
+<text x="725.0" y="514" font-size="8.5" fill="#888" text-anchor="middle">Eq (5.39) 0.853 (radius 0.924) / accurate 0.953</text>
+</svg>
