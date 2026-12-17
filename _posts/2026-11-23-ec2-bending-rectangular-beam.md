@@ -20,7 +20,8 @@ The same 6 m office beam as the shear worked example: 300 × 600 mm, C30/37, B50
 - §9.2.1.1(1), Eq (9.1N) and §9.2.1.1(3): minimum and maximum longitudinal steel
 - §8.2(2): minimum clear spacing between bars
 - EN 1990 Eq (6.10): persistent design situation, γ_G = 1.35, γ_Q = 1.5
-- §5.5(4), Eq (5.10a): neutral-axis limit for linear analysis with limited redistribution — δ ≥ k₁ + k₂·x_u/d, with recommended k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2); at δ = 1 this gives x_u/d ≤ 0.448 for f_ck ≤ 50 MPa. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members; this simply supported beam uses the δ = 1 value as a conservative screen.
+- §5.4(1): linear elastic analysis may be used for the ultimate limit state; for a singly reinforced section analysed under §5.4 with no redistribution, EN 1992-1-1 sets no neutral-axis limit
+- §5.5(4), Eq (5.10a): neutral-axis limit where moments are redistributed in continuous beams or slabs (predominantly flexure, adjacent span ratio 0.5–2) — δ ≥ k₁ + k₂·x_u/d, with recommended k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2); at δ = 1 this gives x_u/d ≤ 0.448 for f_ck ≤ 50 MPa. This simply supported beam, analysed under §5.4 with no redistribution, applies that value only as a self-imposed screen. §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members.
 
 All values below are the EN 1992-1-1 recommended (CEN) values. Check your National Annex before relying on any of them.
 
@@ -163,13 +164,13 @@ A_s,bal = M_bal / (f_yd × z_bal) = 661.2 × 10⁶ / (434.8 × 410.1) = **3,708 
 
 The demand is M_Ed / M_bal = 347.6 / 661.2 = **0.53**. Below 1 means the required steel is less than A_s,bal, so the steel yields before the concrete crushes — the section is under-reinforced. If M_Ed had exceeded M_bal, any steel quantity that satisfied moment would leave the steel below yield, and the section would need compression reinforcement or a larger depth.
 
-The balanced point is a property of the section, not a code limit: it tells you when the steel yields, not whether the section is admissible. The limit on a singly reinforced section comes from §5.5(4), Eq (5.10a), which ties the neutral-axis depth to the redistribution δ used in the analysis:
+The balanced point is a property of the section, not a code limit: it tells you when the steel yields, not whether the section is admissible. This beam is simply supported and analysed under §5.4 (linear elastic analysis), with no redistribution; EN 1992-1-1 sets no neutral-axis limit on a singly reinforced section analysed that way. Admissibility here rests on M_Rd ≥ M_Ed and the §9.2 detailing checks. The neutral-axis limit belongs to §5.5(4), Eq (5.10a), which applies where moments are redistributed in continuous beams or slabs (predominantly flexure, adjacent span ratio 0.5–2) and ties the neutral-axis depth to the redistribution factor δ used in the analysis:
 
 δ ≥ k₁ + k₂ · x_u/d
 
-with k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) at the recommended values. For no redistribution (δ = 1) and ε_cu2 = 3.5 ‰, k₂ = 1.25 and the expression gives x_u/d ≤ 0.448. This post uses that value as a conservative ductility screen; §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members, which is not the case for this simply supported beam. The Designer's Guide to EN 1992-1-1 (§5.2.1) reads clause 5.5 the same way and sets the singly reinforced limit from it: when the moment exceeds the limiting value for the δ used, the section needs compression reinforcement (§5.2.2, Eqs D5.7/D5.8), not more tension steel.
+with k₁ = 0.44 and k₂ = 1.25(0.6 + 0.0014/ε_cu2) at the recommended values. At δ = 1 and ε_cu2 = 3.5 ‰, k₂ = 1.25 and the expression gives x_u/d ≤ 0.448. This post borrows that value as a self-imposed screen — the δ = 1 value from §5.5(4), not a requirement of §5.4; §5.6.3(2) separately caps x_u/d at 0.45 in yield-hinge regions of continuous members, which is not the case for this simply supported beam. The Designer's Guide to EN 1992-1-1 (§5.2.1) treats clause 5.5 as the limit on singly reinforced sections where redistribution is assumed: when the moment exceeds the limiting value for the δ used, the section needs compression reinforcement (§5.2.2, Eqs D5.7/D5.8), not more tension steel.
 
-For this beam, x/d = 0.327 at the provided steel, below 0.448, so a singly reinforced section is admissible and 4H25 is the whole solution. The balanced ratio of 0.617 sits well above both — that margin is what makes the yielding conclusion comfortable.
+For this beam, x/d = 0.327 at the provided steel — below the 0.448 screen and far below the balanced ratio of 0.617 — so 4H25 is the whole solution, and that margin is what makes the yielding conclusion comfortable.
 
 ### Step 9: Detailing Checks
 
@@ -197,11 +198,11 @@ The minimum is max(k₁φ, d_g + 5, 20) = max(25, 25, 20) = **25 mm** with 20 mm
 | A_s required | 1,649 mm² | 1,963.5 mm² (4H25) | 0.84 | ✅ |
 | A_s,min (§9.2.1.1(1)) | 1,963.5 mm² | 246 mm² | 0.13 | ✅ |
 | A_s,max (§9.2.1.1(3)) | 1,963.5 mm² | 7,200 mm² | 0.27 | ✅ |
-| x/d provided | 0.327 | limit 0.448 (§5.5(4), δ = 1) | 0.73 | ✅ |
+| x/d provided | 0.327 | screen 0.448 (§5.5(4) at δ = 1, self-imposed) | 0.73 | ✅ |
 | ε_s at M_Rd (hypothetical) | 7.22 ‰ | ε_yd = 2.174 ‰ (3.3× ε_yd) | — | ✅ |
 | Clear bar spacing (§8.2(2)) | 38 mm | 25 mm | 0.66 | ✅ |
 
-The provided x/d in the table is 177.9 / 544.5 = 0.327; the required one is 0.274. Both sit below the 0.448 ductility screen; the balanced ratio 0.617 is not the design limit, and Step 8 uses it only to show how far the section is from the balanced point.
+The provided x/d in the table is 177.9 / 544.5 = 0.327; the required one is 0.274. Both sit below the 0.448 self-imposed screen (not an EC2 requirement for this beam); the balanced ratio 0.617 is not the design limit, and Step 8 uses it only to show how far the section is from the balanced point.
 
 ## What This Post Does Not Cover
 
