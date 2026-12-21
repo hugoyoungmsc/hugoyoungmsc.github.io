@@ -21,7 +21,7 @@ This post runs the series' frame on a 400 mm circular column: same beams, same e
 - §5.8.9(4), Eq (5.39): (M_Edz/M_Rdz)^a + (M_Edy/M_Rdy)^a ≤ 1.0, with **a = 2 for circular sections — no table**
 - §5.8.9(4) preface: the simplified criterion applies "in the absence of an accurate cross section design for biaxial bending" — the true M–M surface is the other permitted route ([post #7](https://hugoyoungmsc.github.io/2026/12/08/ec2-biaxial-bending-column.html) runs it on a rectangle; this post runs it on a circle)
 - §3.1.7(3), Eq (3.21) and its Note: the rectangular stress block has λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa; where the width of the compression zone decreases toward the extreme compression fibre — a circle does, in every direction; the rectangular sections in this series, bent about a principal axis, have a constant width — the value η·f_cd is reduced by **10 %**, so the block in this post runs at 0.9·f_cd
-- §6.1(4): for cross-sections loaded by the compression force, a minimum eccentricity e₀ = h/30 but not less than 20 mm is assumed. Applying it **in each bending direction** is the design interpretation adopted for this example (founder direction 2026-11-19); the clause itself states only the single minimum — here 20 mm, i.e. a 50.0 kNm floor on each design moment
+- §6.1(4): for cross-sections loaded by the compression force, a minimum eccentricity e₀ = h/30 but not less than 20 mm is assumed. Applying it **in each bending direction** is the design interpretation adopted for this example; the clause itself states only the single minimum — here 20 mm, i.e. a 50.0 kNm floor on each design moment
 - §9.5.2(2), Eq (9.12N): A_s,min = max(0.10·N_Ed/f_yd, 0.002·A_c)
 - §9.5.2(3): A_s,max = 0.04·A_c outside laps
 - §9.5.2(4): **"The number of longitudinal bars in a circular column should not be less than four."**
@@ -91,7 +91,7 @@ The ratios are 0.52 and 1.91 — neither ≤ 0.2 of the other, so the exemption 
 
 Before the section check, one material rule specific to this shape. The rectangular stress block runs at η·f_cd with η = 1.0 for f_ck ≤ 50 MPa (Eq 3.21) — but the Note under §3.1.7(3) says that *if the width of the compression zone decreases in the direction of the extreme compression fibre, the value η f_cd should be reduced by 10 %*. A rectangle's width doesn't; a circle's does, in every direction. The block in this post therefore runs at **0.9·f_cd = 18.0 MPa** — and at this axial level the reduction is not cosmetic: the section sits high on its interaction diagram, where a tenth off the concrete strength costs a large share of the moment capacity.
 
-But four bars are a square pattern, not a circle. The two axis capacities are equal (M_Rd,y = M_Rd,z = **37.8 kNm** at N_Ed, from the same strain-compatibility solver as post #7) and the check reads (its own moments: y 86.8 kNm, z floored at 50.0):
+But four bars are a square pattern, not a circle. The two axis capacities are equal (M_Rd,y = M_Rd,z = **37.8 kNm** at N_Ed, from the same strain-compatibility method as post #7) and the check reads (its own moments: y 86.8 kNm, z floored at 50.0):
 
 (50.0/37.8)² + (86.8/37.8)² = 1.75 + 5.27 = **7.01** — fails, by a wide margin
 
@@ -114,7 +114,7 @@ The accurate trace gives **0.953** ✓ — the section passes, with a 4.7% margi
 
 ### Step 6: What the True Surface Shows — the Hexagon
 
-Tracing the M–M surface at N_Ed for the six-bar arrangement (neutral axis rotated through 90° in 1° steps, the same solver as post #7) gives a curve that is *nearly* the a = 2 ellipse but not quite: the six bars make it scalloped.
+Tracing the M–M surface at N_Ed for the six-bar arrangement (neutral axis rotated through 90° in equal steps, the same strain-compatibility method as post #7) gives a curve that is *nearly* the a = 2 ellipse but not quite: the six bars make it scalloped.
 
 ![Circular column — section and the scalloped M–M surface](/assets/ec2-circular-column.svg)
 
@@ -142,14 +142,14 @@ This is why the Designer's Guide's circular charts (Fig 5.10) are drawn as lower
 
 ### Step 7: Validation Against the Designer's Guide
 
-The circular solver was checked three ways:
+The circular calculation was checked three ways:
 
 1. **Brute-force integration** of the stress-block segment area and centroid at five depths (agreement < 2 × 10⁻⁵).
-2. **The Designer's Guide's Fig 5.10(c) charts** (d/h = 0.7, six bars, f_ck ≤ 50): with the Guide's basis (α_cc = 0.85, f_yd = 435 MPa; the axes are normalised so the α_cc factor cancels) the solver reproduces the chart's lower-bound envelope: seven of the nine comparison points are within 2%, the worst 6.3% at the low-steel, high-axial corner. The chart was digitised from a 600-dpi page render with gridline-calibrated axes.
+2. **The Designer's Guide's Fig 5.10(c) charts** (d/h = 0.7, six bars, f_ck ≤ 50): with the Guide's basis (α_cc = 0.85, f_yd = 435 MPa; the axes are normalised so the α_cc factor cancels) the calculation reproduces the chart's lower-bound envelope: seven of the nine comparison points are within 2%, the worst 6.3% at the low-steel, high-axial corner. The chart was digitised from a 600-dpi page render with gridline-calibrated axes.
 
-   The residual has two sources, and it is worth splitting them. **Digitisation**: reading the curve crossings gives ±0.002 in M̄, which at the worst point (M̄ ≈ 0.09) is about 2% of the value. **Stress model**: the Guide's charts are computed with the parabolic-rectangular diagram (Guide §5.2.5), while this solver uses EC2's λ-block; an independent parabolic-rectangular calculation gives moments 1.1–3.0% below the λ-block at the nine chart points — not a few tenths. The cited Guide page states the parabolic-rectangular derivation only for the rectangular charts; the circular charts' stress model is an inference, not a stated fact. Neither source changes the conclusion: the envelope is reproduced.
+   The residual has two sources, and it is worth splitting them. **Digitisation**: reading the curve crossings gives ±0.002 in M̄, which at the worst point (M̄ ≈ 0.09) is about 2% of the value. **Stress model**: the Guide's charts are computed with the parabolic-rectangular diagram (Guide §5.2.5), while this calculation uses EC2's λ-block; an independent parabolic-rectangular calculation gives moments 1.1–3.0% below the λ-block at the nine chart points — not a few tenths. The cited Guide page states the parabolic-rectangular derivation only for the rectangular charts; the circular charts' stress model is an inference, not a stated fact. Neither source changes the conclusion: the envelope is reproduced.
 
-   One basis note, because this post uses two of them. The chart comparison runs the block at **η = 1.0**, on the assumption that the circular charts follow the Guide's parabolic-rectangular basis (stated only for the rectangular charts) — its plateau is f_cd and it carries no η at all, so the charts embody no circular reduction. The design numbers in this post use the block with the §3.1.7(3) Note at 0.9·f_cd, which is exactly why they sit below the Guide's envelopes: re-run at the Note's basis, the solver lands 5–10% under the digitised curves. That is the Note doing its work, not a discrepancy.
+   One basis note, because this post uses two of them. The chart comparison runs the block at **η = 1.0**, on the assumption that the circular charts follow the Guide's parabolic-rectangular basis (stated only for the rectangular charts) — its plateau is f_cd and it carries no η at all, so the charts embody no circular reduction. The design numbers in this post use the block with the §3.1.7(3) Note at 0.9·f_cd, which is exactly why they sit below the Guide's envelopes: re-run at the Note's basis, the calculation lands 5–10% under the digitised curves. That is the Note doing its work, not a discrepancy.
 3. **Strain-field limit**: as x → ∞ the axial force tends to (A_c − A_s)·0.9f_cd + A_s·ε_c3·E_s = 2 209 + 1 031 = **3 240 kN**. The limit being above N_Ed does not by itself mean the section is not in full compression: at N_Ed the solved neutral axis is x = 357.1 mm < D = 400 mm, so the section is not in full compression. The ε_c3 pivot is the bilinear-diagram convention used throughout the series; an ε_c2-basis variant would move the 4H20 M_Rd by about 2 % and the limit to 3,387 kN, with no verdict change.
 
 ### Sensitivities

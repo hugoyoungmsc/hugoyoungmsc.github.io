@@ -101,7 +101,7 @@ where `d_s,t`, `d_s,c` and `d_c` are the distances of the tensile steel, compres
 
 ### Step 4: One Complete Point — x = 132.40 mm
 
-The design axial force is 800 kN. N increases with x within each bar interval (there are small steps where a bar enters the block); a bisection bracketed between the bar depths finds the depth that gives that N:
+The design axial force is 800 kN. N increases with x within each bar interval (there are small steps where a bar enters the block); a trial search bracketed between the bar depths finds the depth that gives that N:
 
 | x (mm) | N (kN) | M (kNm) |
 |--------|--------|---------|

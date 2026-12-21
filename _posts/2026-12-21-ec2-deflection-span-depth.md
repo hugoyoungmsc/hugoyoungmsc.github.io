@@ -144,7 +144,7 @@ Two corrections in §7.4.2(2) do not apply here, but they catch people out:
 
 The JRC flat slab is the useful comparison. Its Table 7.4N base value is 24 (K = 1.2, ρ ≈ 0.5 %), the 310/241 adjustment gives 30.9, and the actual ratio is 6,900/172 = 40.1 — the longer span less the support widths. That is 30 % on the 0.5 % table basis (0.5 → 0.65 %), or about 16 % on the actual 0.56 % required — not the slab-on-beams' 18 %. The longer span and the lower K both work against it.
 
-### Step 8: What Civion Does
+### Step 8: The §7.4.2 Route in the Tool
 
 Civion's beam module implements the complete §7.4.2 route below; the slab module shares it except for the flanged-section factor, since the slab route is rectangular:
 
