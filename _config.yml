@@ -19,6 +19,6 @@ plugins:
 # in the same change (see HugoYoung/journal/2026-12-22-distribution-funnel-fix-plan.md §6).
 # goatcounter_code: hugoyoungmsc
 
-# Google Search Console property for https://blog.civion.cloud (URL-prefix, HTML tag):
-# paste the token from the Search Console snippet here; the meta tag renders only when set.
-# google_site_verification: TOKEN
+# Google Search Console property https://blog.civion.cloud (URL-prefix, HTML tag).
+# The meta tag in _includes/head.html renders only when this key is set.
+google_site_verification: kvHO2Pb_J3_wUOgqU8BCQHaKNRoY1Xh4Og24jwbXHXs
