@@ -205,6 +205,6 @@ The workbook carries the inputs, every intermediate value above, and the notes o
 
 ## What I'm Building
 
-Slenderness is the check that decides which moment you are actually designing for, and it is the one most often left out of a section spreadsheet. I'm building Civion's EC2 RC Column Section Designer to run the slenderness check and the P-M interaction on the same column, so the second-order moment feeds straight into the section check instead of being retyped. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Slenderness is the check that decides which moment you are actually designing for, and it is the one most often left out of a section spreadsheet. I'm building Civion's EC2 RC Column Section Designer to run the slenderness check and the P-M interaction on the same column, so the second-order moment feeds straight into the section check instead of being retyped. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
 
 ---

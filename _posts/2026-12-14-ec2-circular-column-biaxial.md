@@ -189,6 +189,6 @@ The workbook carries the inputs, the slenderness and second-order chain, all fiv
 
 ## What I'm Building
 
-Circular columns are where spreadsheet checks quietly stop: the axes are handled by symmetry, the bars rarely are, and the a = 2 shortcut hides the difference. I'm building Civion's EC2 RC Column Section Designer to run the §5.8.9 chain on rectangular and circular sections and — where a section sits near the limit — trace the true M–M interaction, including the direction a layout is weakest in, the same way this post does by hand. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Circular columns are where spreadsheet checks quietly stop: the axes are handled by symmetry, the bars rarely are, and the a = 2 shortcut hides the difference. I'm building Civion's EC2 RC Column Section Designer to run the §5.8.9 chain on rectangular and circular sections and — where a section sits near the limit — trace the true M–M interaction, including the direction a layout is weakest in, the same way this post does by hand. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
 
 ---

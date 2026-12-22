@@ -216,4 +216,4 @@ The workbook carries every value in this post — inputs, the quadratic, the bal
 
 ## What I'm Building
 
-Bending design is where most spreadsheet errors enter a project: a wrong lever arm or an unchecked second root is invisible in the output and decisive in the design. I'm building Civion's EC2 Beam Designer to run this equilibrium — and the strain-compatibility check behind it — across load cases at once, with every intermediate value kept visible. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Bending design is where most spreadsheet errors enter a project: a wrong lever arm or an unchecked second root is invisible in the output and decisive in the design. I'm building Civion's EC2 Beam Designer to run this equilibrium — and the strain-compatibility check behind it — across load cases at once, with every intermediate value kept visible. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.

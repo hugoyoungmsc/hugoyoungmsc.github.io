@@ -287,4 +287,4 @@ The workbook carries the worked values, the switch moment M* and one illustrativ
 
 ## What I'm Building
 
-A flanged beam exposes the quiet assumptions in a bending check: which width is in compression, whether the block stays in the flange, and where the flange stops existing. I'm building Civion's EC2 Beam Designer to keep those assumptions visible — every intermediate value on the page, not just the utilisation. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+A flanged beam exposes the quiet assumptions in a bending check: which width is in compression, whether the block stays in the flange, and where the flange stops existing. I'm building Civion's EC2 Beam Designer to keep those assumptions visible — every intermediate value on the page, not just the utilisation. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.

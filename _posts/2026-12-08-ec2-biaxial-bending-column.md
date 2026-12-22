@@ -166,6 +166,6 @@ The workbook carries the inputs, every intermediate value, both reinforcement ca
 
 ## What I'm Building
 
-Biaxial bending is the check most spreadsheets skip, and it is the one that decides the corner columns. I'm building Civion's EC2 RC Column Section Designer to run the §5.8.9 exemption and Eq (5.39) directly on the P-M interaction it already computes — and, where a section sits near the limit, the accurate M–M interaction this post traces by hand. The simplified criterion and the true surface, from one model, the same numbers this post produces in one step. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Biaxial bending is the check most spreadsheets skip, and it is the one that decides the corner columns. I'm building Civion's EC2 RC Column Section Designer to run the §5.8.9 exemption and Eq (5.39) directly on the P-M interaction it already computes — and, where a section sits near the limit, the accurate M–M interaction this post traces by hand. The simplified criterion and the true surface, from one model, the same numbers this post produces in one step. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
 
 ---

@@ -181,6 +181,6 @@ The workbook carries the inputs, the step-by-step calculation and the notes for 
 
 ## What I'm Building
 
-Crack width is where a section design usually ends, and it is the check most often skipped by spreadsheet-built beams. I'm building Civion to run the ULS checks and this SLS check on the same section, so the answer comes with the reinforcement layout that satisfies both. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Crack width is where a section design usually ends, and it is the check most often skipped by spreadsheet-built beams. I'm building Civion to run the ULS checks and this SLS check on the same section, so the answer comes with the reinforcement layout that satisfies both. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
 
 ---

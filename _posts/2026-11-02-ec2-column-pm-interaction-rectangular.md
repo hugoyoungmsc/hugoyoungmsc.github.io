@@ -220,7 +220,7 @@ If you spot a mistake or want a variation of this example, write to me at hugo@c
 
 ## What I'm Building
 
-I'm building a tool that takes the section, the bars and the load cases, and returns this P-M diagram — plus the design check, the governing point, and a report. The interaction diagram is the part every column design needs and every spreadsheet rebuilds. If that sounds useful, write to me at hugo@civion.cloud and I'll tell you when it's ready.
+I'm building a tool that takes the section, the bars and the load cases, and returns this P-M diagram — plus the design check, the governing point, and a report. The interaction diagram is the part every column design needs and every spreadsheet rebuilds. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
 
 ---
 

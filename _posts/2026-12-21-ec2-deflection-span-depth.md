@@ -189,4 +189,4 @@ The workbook carries the principal values in this post — the two branches, the
 
 ## What I'm Building
 
-Deflection is where a calculation that looked finished quietly stops being finished. I'm building Civion's EC2 Beam and Slab Designers to keep the §7.4.2 branch, the ρ/ρ₀ test and the correction factors visible on the results page, with the utilisation next to the limit rather than buried in a report. If that sounds useful, write to me at <hugo@civion.cloud> and I'll tell you when it's ready.
+Deflection is where a calculation that looked finished quietly stops being finished. I'm building Civion's EC2 Beam and Slab Designers to keep the §7.4.2 branch, the ρ/ρ₀ test and the correction factors visible on the results page, with the utilisation next to the limit rather than buried in a report. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
