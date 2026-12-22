@@ -4,7 +4,7 @@ description: >-
   Worked calculation examples to the Eurocodes, step by step.
   Every intermediate value shown, every clause cited.
 baseurl: ""
-url: "https://hugoyoungmsc.github.io"
+url: "https://blog.civion.cloud"
 author:
   name: Hugo Young
 theme: minima

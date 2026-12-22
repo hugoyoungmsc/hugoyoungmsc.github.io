@@ -19,7 +19,7 @@ This post runs the series' frame on a 400 mm circular column: same beams, same e
 - §5.8.9(3), Eq (5.38a): λ_y/λ_z ≤ 2 and λ_z/λ_y ≤ 2
 - §5.8.9(3), Eq (5.38b): (e_y/h_eq)/(e_z/b_eq) ≤ 0.2 or the inverse; b_eq = i_y·√12 and h_eq = i_z·√12 — for a circle i = D/4, so h_eq = b_eq = 0.866D
 - §5.8.9(4), Eq (5.39): (M_Edz/M_Rdz)^a + (M_Edy/M_Rdy)^a ≤ 1.0, with **a = 2 for circular sections — no table**
-- §5.8.9(4) preface: the simplified criterion applies "in the absence of an accurate cross section design for biaxial bending" — the true M–M surface is the other permitted route ([post #7](https://hugoyoungmsc.github.io/2026/12/08/ec2-biaxial-bending-column.html) runs it on a rectangle; this post runs it on a circle)
+- §5.8.9(4) preface: the simplified criterion applies "in the absence of an accurate cross section design for biaxial bending" — the true M–M surface is the other permitted route ([post #7](https://blog.civion.cloud/2026/12/08/ec2-biaxial-bending-column.html) runs it on a rectangle; this post runs it on a circle)
 - §3.1.7(3), Eq (3.21) and its Note: the rectangular stress block has λ = 0.8 and η = 1.0 for f_ck ≤ 50 MPa; where the width of the compression zone decreases toward the extreme compression fibre — a circle does, in every direction; the rectangular sections in this series, bent about a principal axis, have a constant width — the value η·f_cd is reduced by **10 %**, so the block in this post runs at 0.9·f_cd
 - §6.1(4): for cross-sections loaded by the compression force, a minimum eccentricity e₀ = h/30 but not less than 20 mm is assumed. Applying it **in each bending direction** is the design interpretation adopted for this example; the clause itself states only the single minimum — here 20 mm, i.e. a 50.0 kNm floor on each design moment
 - §9.5.2(2), Eq (9.12N): A_s,min = max(0.10·N_Ed/f_yd, 0.002·A_c)
@@ -179,7 +179,7 @@ The circular calculation was checked three ways:
 
 ## What This Post Does Not Cover
 
-Column shear, fire and seismic design, and global sway analysis are outside this example — the frame is braced and the moments are taken as given. Detailing (lap lengths, anchorage, confinement and the spiral or hoop arrangement) and the design of the beams that deliver the moments are separate checks. The nominal-stiffness second-order route is not repeated here; [post #4](https://hugoyoungmsc.github.io/2026/11/16/ec2-column-slenderness.html) covers it and [post #7](https://hugoyoungmsc.github.io/2026/12/08/ec2-biaxial-bending-column.html) compares it against nominal curvature. The circular section is checked under biaxial bending only; torsion, punching at any slab connection and the column base are out of scope.
+Column shear, fire and seismic design, and global sway analysis are outside this example — the frame is braced and the moments are taken as given. Detailing (lap lengths, anchorage, confinement and the spiral or hoop arrangement) and the design of the beams that deliver the moments are separate checks. The nominal-stiffness second-order route is not repeated here; [post #4](https://blog.civion.cloud/2026/11/16/ec2-column-slenderness.html) covers it and [post #7](https://blog.civion.cloud/2026/12/08/ec2-biaxial-bending-column.html) compares it against nominal curvature. The circular section is checked under biaxial bending only; torsion, punching at any slab connection and the column base are out of scope.
 
 ## Download
 
