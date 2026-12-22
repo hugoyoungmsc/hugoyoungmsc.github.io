@@ -127,7 +127,7 @@ That is the governing case. The section passes either way — but 16% of the ste
 
 ### Step 6: Three Cross-Checks
 
-**Moment magnifier.** The nominal stiffness route of §5.8.7 gives N_B = 7 280 kN and a magnification factor of 1.32, so M_Ed,y = 88.3 kNm and M_Ed,z = 25.3 kNm — a check of 0.69. It passes comfortably, and it disagrees with the nominal curvature route in the minor direction by more than I expected. The reason is structural: the magnifier scales the first-order moment, and the minor-axis first-order moment is small, while the nominal-curvature M₂ depends on the section's ultimate curvature and barely knows how small the first-order moment is. §5.8.9(4) requires second-order effects in each direction; the nominal curvature value is the one I would design to. When two permitted methods disagree, this post uses the larger moment.
+**Moment magnifier.** The nominal stiffness route of §5.8.7 works per axis, with I_s taken about the axis of bending: about y all six bars sit at z = ±94.5 mm (N_B = 7 280 kN, factor 1.32), while about z only the four bars at y = ±94.5 mm count (N_B = 5 557 kN, factor 1.46). So M_Ed,y = 1.32 × 66.9 = 88.3 kNm and M_Ed,z = 1.46 × 19.2 = 28.0 kNm — a check of 0.71. It passes comfortably, and it disagrees with the nominal curvature route in the minor direction by more than I expected. The reason is structural: the magnifier scales the first-order moment, and the minor-axis first-order moment is small, while the nominal-curvature M₂ depends on the section's ultimate curvature and barely knows how small the first-order moment is. §5.8.9(4) requires second-order effects in each direction; the nominal curvature value is the one I would design to. When two permitted methods disagree, this post uses the larger moment.
 
 **The Designer's Guide, Example 5.4.** Run the same criterion on the Guide's 300 × 400, C50/60 biaxially bent column (N = 2 000 kN, M = 234/100 kNm, 4H32) and the check gives M_Rd = 328.5/216.3 kNm against the Guide's chart-derived 331.2/219 — within about 1% — and a check of 1.028 against the Guide's 1.02, on the Guide's own f_yd = 434.78 MPa basis. Chart interpolation and strain-compatibility bookkeeping account for the difference; the conclusion (that section is close to, but just over, the limit with 4H32) is the same.
 
@@ -151,7 +151,7 @@ That is the governing case. The section passes either way — but 16% of the ste
 | 4H25: M_Ed,y / M_Ed,z | 88.7 / 41.0 kNm | M_Rd 104.7 kNm | Eq (5.39) **1.07**, rigorous **1.022** — **fails** |
 | 6H25: governing, imperfection about z | 79.5 / 57.5 kNm | M_Rd 137.2 / 114.8 kNm | Eq (5.39) **0.89**, rigorous **0.88** — **passes** |
 | 6H25: imperfection about y | 91.4 / 45.6 kNm | M_Rd 137.2 / 114.8 kNm | Eq (5.39) 0.88, rigorous 0.88 — passes |
-| 6H25: magnifier cross-check | 88.3 / 25.3 kNm | — | 0.69 ✓ (not governing) |
+| 6H25: magnifier cross-check | 88.3 / 28.0 kNm | — | 0.71 ✓ (not governing) |
 | ρ, 6H25 | 3.27% | 0.2–4% | ✓ |
 
 ## What This Post Does Not Cover
