@@ -11,4 +11,11 @@
   <!-- minima-head-override: repo-local copy of minima 2.5.1 _includes/head.html;
        keep in sync if minima is upgraded. -->
   <meta name="google-site-verification" content="Vq-gbJf7ySO3sjwsXZleCIgZvoYssCoY_pzQLNAiKlU" />
+  {%- if site.google_site_verification -%}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
+  {%- endif -%}
+  {%- if jekyll.environment == 'production' and site.goatcounter_code -%}
+  <script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
+  {%- endif -%}
 </head>

@@ -11,3 +11,14 @@ theme: minima
 
 plugins:
   - jekyll-sitemap
+
+# Analytics (optional, cookieless): set a GoatCounter site code to enable page counts.
+# Sign up at https://www.goatcounter.com (free for non-commercial use); the code is the
+# subdomain prefix — e.g. "hugoyoungmsc" for https://hugoyoungmsc.goatcounter.com.
+# Enabling this changes the "no analytics" sentence in Civion/public/privacy.html — update it
+# in the same change (see HugoYoung/journal/2026-12-22-distribution-funnel-fix-plan.md §6).
+# goatcounter_code: hugoyoungmsc
+
+# Google Search Console property for https://blog.civion.cloud (URL-prefix, HTML tag):
+# paste the token from the Search Console snippet here; the meta tag renders only when set.
+# google_site_verification: TOKEN

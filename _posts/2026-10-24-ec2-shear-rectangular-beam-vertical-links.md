@@ -163,7 +163,7 @@ If you spot a mistake or want a variation of this example, write to me at hugo@c
 
 ## What I'm Building
 
-I'm building a tool that runs this exact sequence — section in, it checks V_Rd,c, V_Rd,max, sizes the links, and shows the traps before you hit them: the ν₁ shortcut, the CEN/French-NA differences, the 0.998 near-miss. Twenty minutes of arithmetic becomes twenty seconds. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself.
+I'm building a tool that runs this exact sequence — section in, it checks V_Rd,c, V_Rd,max, sizes the links, and shows the traps before you hit them: the ν₁ shortcut, the CEN/French-NA differences, the 0.998 near-miss. Twenty minutes of arithmetic becomes twenty seconds. If that sounds useful, Civion is live in early access — free during early access, no payment details. Create an account at [app.civion.cloud](https://app.civion.cloud/register) and run this calculation yourself — or try the live demo first, no account needed, at [app.civion.cloud/demo](https://app.civion.cloud/demo).
 
 ---
 
