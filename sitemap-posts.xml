@@ -7,6 +7,9 @@ permalink: /sitemap-posts.xml
   <url>
     <loc>{{ '/' | absolute_url }}</loc>
   </url>
+  <url>
+    <loc>{{ '/ec2-worked-examples/' | absolute_url }}</loc>
+  </url>
 {% for post in site.posts %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>
