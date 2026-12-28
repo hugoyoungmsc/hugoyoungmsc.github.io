@@ -18,6 +18,7 @@ One worked example per EN 1992-1-1 (Eurocode 2) check. Every intermediate value 
 | §5.8.9 — Biaxial bending of a slender column | [EC2 §5.8.9: biaxial bending](/2026/12/08/ec2-biaxial-bending-column.html) | [Workbook](/assets/ec2-biaxial-bending.xlsx) |
 | §5.8.9 — Circular column, biaxial bending and the M–M surface | [EC2 §5.8.9: circular column](/2026/12/14/ec2-circular-column-biaxial.html) | [Workbook](/assets/ec2-circular-column.xlsx) |
 | §7.4.2 — Deflection control by span/depth | [EC2 §7.4.2: deflection](/2026/12/21/ec2-deflection-span-depth.html) | [Workbook](/assets/ec2-deflection-span-depth.xlsx) |
+| §5.8.9(4) — Biaxial bending, arbitrary section (N–M–M surface) | [EC2 §5.8.9(4): N–M–M surface](/2026/12/28/ec2-nmm-surface-arbitrary-section.html) | [Workbook](/assets/ec2-nmm-surface-arbitrary-section.xlsx) |
 
 These examples are the calculations Civion automates: EN 1992-1-1 member checks with the clause behind each number. The public [verification record](https://civion.cloud/verification.html) lists the published cases each module is checked against, and the [live demo](https://app.civion.cloud/demo) needs no account.
 
