@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" role="img" aria-label="M-N interaction, FEM-Design 9.2.7 published values against Civion" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+<title>M-N interaction, FEM-Design 9.2.7 published values against Civion</title>
+<rect width="940" height="500" fill="#ffffff"/>
+<text x="16" y="27" font-size="15.5" font-weight="600" fill="#13273d">M–N interaction — FEM-Design 9.2.7 against Civion</text>
+<text x="16" y="45" font-size="11.5" fill="#5c6b7a">300 × 300 column, C20/30, 4 φ20, N = 500 kN. Lines: Civion resistance; markers: the published FEM-Design values.</text>
+<line x1="66.0" y1="78.0" x2="66.0" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="66.0" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">0</text>
+<line x1="149.3" y1="78.0" x2="149.3" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="149.3" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">20</text>
+<line x1="232.7" y1="78.0" x2="232.7" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="232.7" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">40</text>
+<line x1="316.0" y1="78.0" x2="316.0" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="316.0" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">60</text>
+<line x1="399.3" y1="78.0" x2="399.3" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="399.3" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">80</text>
+<line x1="482.7" y1="78.0" x2="482.7" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="482.7" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">100</text>
+<line x1="566.0" y1="78.0" x2="566.0" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="566.0" y="473.0" font-size="10.5" fill="#5c6b7a" text-anchor="middle">120</text>
+<line x1="66.0" y1="456.0" x2="566.0" y2="456.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="459.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">0</text>
+<line x1="66.0" y1="393.0" x2="566.0" y2="393.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="396.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">300</text>
+<line x1="66.0" y1="330.0" x2="566.0" y2="330.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="333.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">600</text>
+<line x1="66.0" y1="267.0" x2="566.0" y2="267.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="270.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">900</text>
+<line x1="66.0" y1="204.0" x2="566.0" y2="204.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="207.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">1200</text>
+<line x1="66.0" y1="141.0" x2="566.0" y2="141.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="144.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">1500</text>
+<line x1="66.0" y1="78.0" x2="566.0" y2="78.0" stroke="#dbe4ee" stroke-width="1"/>
+<text x="58.0" y="81.5" font-size="10.5" fill="#5c6b7a" text-anchor="end">1800</text>
+<line x1="66.0" y1="456.0" x2="566.0" y2="456.0" stroke="#c9d6e3" stroke-width="1"/>
+<line x1="66.0" y1="78.0" x2="66.0" y2="456.0" stroke="#c9d6e3" stroke-width="1"/>
+<text x="316.0" y="494.0" font-size="11.5" fill="#13273d" text-anchor="middle">M_Rd (kNm)</text>
+<text x="18" y="267.0" font-size="11.5" fill="#13273d" text-anchor="middle" transform="rotate(-90 18 267.0)">N (kN)</text>
+<path d="M332.5 456.0 L342.3 451.5 L352.0 447.1 L361.6 442.6 L371.2 438.1 L380.6 433.7 L389.9 429.2 L399.0 424.7 L408.1 420.3 L416.9 415.8 L425.6 411.4 L434.0 406.9 L442.3 402.4 L450.3 398.0 L458.0 393.5 L465.5 389.0 L471.6 384.6 L476.9 380.1 L481.8 375.6 L486.1 371.2 L490.0 366.7 L493.3 362.2 L496.2 357.8 L498.6 353.3 L500.5 348.8 L499.5 344.4 L494.3 339.9 L489.2 335.4 L484.1 331.0 L478.9 326.5 L473.8 322.1 L468.6 317.6 L463.4 313.1 L458.2 308.7 L452.9 304.2 L447.6 299.7 L442.2 295.3 L436.8 290.8 L431.3 286.3 L425.8 281.9 L420.2 277.4 L414.4 272.9 L408.6 268.5 L402.7 264.0 L396.7 259.5 L390.6 255.1 L384.4 250.6 L378.0 246.1 L371.5 241.7 L364.8 237.2 L358.0 232.8 L351.1 228.3 L343.9 223.8 L336.6 219.4 L329.1 214.9 L321.5 210.4 L313.6 206.0 L305.5 201.5 L297.2 197.0 L288.7 192.6 L279.9 188.1 L271.0 183.6 L261.4 179.2 L251.8 174.7 L242.2 170.2 L232.5 165.8 L222.9 161.3 L213.3 156.8 L203.6 152.4 L194.0 147.9 L184.3 143.5 L174.6 139.0 L165.0 134.5 L155.3 130.1 L145.6 125.6 L135.9 121.1 L126.2 116.7 L116.5 112.2 L106.7 107.7 L97.0 103.3 L69.9 98.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350.5 456.0 L353.4 451.5 L356.4 447.1 L359.3 442.6 L362.3 438.1 L365.3 433.7 L368.2 429.2 L371.1 424.7 L374.0 420.3 L376.9 415.8 L379.7 411.4 L382.4 406.9 L385.0 402.4 L387.6 398.0 L390.1 393.5 L392.5 389.0 L394.7 384.6 L396.9 380.1 L398.9 375.6 L400.8 371.2 L402.5 366.7 L404.1 362.2 L405.6 357.8 L406.9 353.3 L406.5 348.8 L404.3 344.4 L402.1 339.9 L399.9 335.4 L397.5 331.0 L395.1 326.5 L392.7 322.1 L390.1 317.6 L387.5 313.1 L384.8 308.7 L382.0 304.2 L379.1 299.7 L376.0 295.3 L372.9 290.8 L369.7 286.3 L366.4 281.9 L362.9 277.4 L359.3 272.9 L355.6 268.5 L351.8 264.0 L347.8 259.5 L343.7 255.1 L339.5 250.6 L335.1 246.1 L330.5 241.7 L325.8 237.2 L320.9 232.8 L315.9 228.3 L310.7 223.8 L305.4 219.4 L299.8 214.9 L294.1 210.4 L288.3 206.0 L282.2 201.5 L275.9 197.0 L269.5 192.6 L262.9 188.1 L256.0 183.6 L249.0 179.2 L241.8 174.7 L234.5 170.2 L226.9 165.8 L219.2 161.3 L211.4 156.8 L203.4 152.4 L194.0 147.9 L183.6 143.5 L173.3 139.0 L162.9 134.5 L152.5 130.1 L142.2 125.6 L131.8 121.1 L121.4 116.7 L110.9 112.2 L100.5 107.7 L90.0 103.3 L68.8 98.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="499.7" cy="351.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2.2"/>
+<circle cx="407.5" cy="351.0" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2.2"/>
+<text x="509.7" y="355.0" font-size="11.5" font-weight="600" fill="#13273d">104.1</text>
+<text x="397.5" y="355.0" font-size="11.5" font-weight="600" fill="#13273d" text-anchor="end">81.96</text>
+<text x="592.0" y="90.0" font-size="11.5" font-weight="600" fill="#13273d">How to read</text>
+<line x1="592.0" y1="110.0" x2="618.0" y2="110.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<text x="628.0" y="114.0" font-size="11.5" fill="#13273d">Civion — principal axis (θ = 0°)</text>
+<line x1="592.0" y1="134.0" x2="618.0" y2="134.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<text x="628.0" y="138.0" font-size="11.5" fill="#13273d">Civion — 45° direction (resultant)</text>
+<circle cx="605.0" cy="160.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="628.0" y="164.0" font-size="11.5" fill="#13273d">FEM-Design 9.2.7 published, principal: 104.1 kNm</text>
+<circle cx="605.0" cy="184.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="628.0" y="188.0" font-size="11.5" fill="#13273d">FEM-Design 9.2.7 published, 45°: 81.96 kNm</text>
+<text x="592.0" y="218.0" font-size="11" fill="#5c6b7a">Markers at N = 500 kN. Civion at the same load:</text>
+<text x="592.0" y="235.0" font-size="11" fill="#5c6b7a">104.08 kNm (principal) and 81.95 kNm (45°) —</text>
+<text x="592.0" y="252.0" font-size="11" fill="#5c6b7a">−0.02 % and −0.01 % against the published values.</text>
+<text x="592.0" y="278.0" font-size="10.5" fill="#5c6b7a">Source S8: StruSoft, FEM-Design Verification Examples</text>
+<text x="592.0" y="293.0" font-size="10.5" fill="#5c6b7a">v1.6 (2019), §9.2.7, pp. 301–308. Benchmark B-25.</text>
+</svg>
