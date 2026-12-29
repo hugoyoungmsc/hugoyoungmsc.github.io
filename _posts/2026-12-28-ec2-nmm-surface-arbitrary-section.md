@@ -146,7 +146,7 @@ Basis note: these numbers place the steel on the full bar area, the same basis a
 
 ## What This Post Does Not Cover
 
-This is the cross-section check only: N_Ed and the moments are the design values already found, and slenderness and second-order effects (§5.8.6–§5.8.8) are the subject of [post #4](https://blog.civion.cloud/2026/11/16/ec2-column-slenderness.html), [post #7](https://blog.civion.cloud/2026/12/08/ec2-biaxial-bending-column.html) and [post #11](https://blog.civion.cloud/2027/01/18/ec2-curvature-vs-stiffness.html). Shear, crack width and detailing are separate checks.
+This is the cross-section check only: N_Ed and the moments are the design values already found, and slenderness and second-order effects (§5.8.6–§5.8.8) are the subject of [post #4](https://blog.civion.cloud/2026/11/16/ec2-column-slenderness.html), [post #7](https://blog.civion.cloud/2026/12/08/ec2-biaxial-bending-column.html) and post #11 (coming 18 January 2027). Shear, crack width and detailing are separate checks.
 
 The surface is built on the §3.1.7(1) parabola-rectangle diagram — the basis of both anchors. The §3.1.7(3) rectangular block (and its Note's 10 % reduction) is the other EC2 alternative and is not used here.
 
